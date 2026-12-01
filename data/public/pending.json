@@ -1,5 +1,20 @@
 [
  {
+  "id": "lead-brand-naheed-9720afa95a",
+  "kind": "deal_lead",
+  "sourceId": "brand-naheed",
+  "sourceName": "Naheed Supermarket",
+  "brandName": "Naheed Supermarket",
+  "brandId": "brand-naheed",
+  "category": "grocery",
+  "title": "Naheed Supermarket website mentions up to 6% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://www.naheed.pk",
+  "discountPercent": 6,
+  "riskyHost": false,
+  "foundAt": "2026-12-01T12:26:04.573219Z"
+ },
+ {
   "id": "lead-6bfc8bd18f",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -12,21 +27,21 @@
   "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-01T06:12:21.850137Z"
+  "foundAt": "2026-12-01T12:26:04.573219Z"
  },
  {
-  "id": "lead-brand-naheed-5499a76c38",
+  "id": "lead-8e67c040da",
   "kind": "deal_lead",
-  "sourceId": "brand-naheed",
-  "sourceName": "Naheed Supermarket",
-  "brandName": "Naheed Supermarket",
-  "brandId": "brand-naheed",
-  "category": "grocery",
-  "title": "Naheed Supermarket website mentions up to 40% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://www.naheed.pk",
-  "discountPercent": 40,
+  "sourceId": "meta-pk-shoes",
+  "sourceName": "Meta Ad Library",
+  "brandName": "CSS China Shoes Store: Easy Exchange",
+  "brandId": null,
+  "category": "shoes",
+  "title": "CSS China Shoes Store: Easy Exchange - Fast delivery Cash on delivery all over Pakistan Upgrade your footwear level ! Stylish seasonal collection arrived ! dont",
+  "detail": "Easy Exchange - Fast delivery Cash on delivery all over Pakistan Upgrade your footwear level ! Stylish seasonal collection arrived ! dont miss the season and live well looked in every season Low impression count CSSONLINESHOP.COM PKR3,700 Clearance Sale 30% OFF Platform lace up sneakers casual 2.5 i",
+  "url": "https://www.facebook.com/ads/library/?id=2399032947619193",
+  "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-11-26T20:51:41.367932Z"
+  "foundAt": "2026-12-01T12:26:04.573219Z"
  }
 ]
