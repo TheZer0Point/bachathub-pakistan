@@ -1,5 +1,15 @@
 [
  {
+  "id": "al-brand-dvago-failing-202612021536",
+  "sourceId": "brand-dvago",
+  "kind": "failing",
+  "severity": "high",
+  "title": "Scraper: Dvago Pharmacy failed 3 times in a row",
+  "description": "All fallback methods failed. Last error: home ReadTimeout; home ReadTimeout. Last good data is kept for 72h. Source paused for 6h, then retried automatically. URL: https://www.dvago.pk/",
+  "createdAt": "2026-12-02T15:36:14.419037Z",
+  "status": "open"
+ },
+ {
   "id": "al-meta-pk-grocery-failing-202611300520",
   "sourceId": "meta-pk-grocery",
   "kind": "failing",
