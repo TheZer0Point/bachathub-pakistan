@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-brand-naheed-9720afa95a",
-  "kind": "deal_lead",
-  "sourceId": "brand-naheed",
-  "sourceName": "Naheed Supermarket",
-  "brandName": "Naheed Supermarket",
-  "brandId": "brand-naheed",
-  "category": "grocery",
-  "title": "Naheed Supermarket website mentions up to 6% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://www.naheed.pk",
-  "discountPercent": 6,
-  "riskyHost": false,
-  "foundAt": "2026-12-02T19:53:43.365772Z"
- },
- {
   "id": "lead-b8d2b9d4fe",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1112701501355563",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-02T19:53:43.365772Z"
+  "foundAt": "2026-12-03T02:04:05.750006Z"
  },
  {
   "id": "lead-7dfe9be905",
@@ -42,37 +27,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1631683305094118",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-02T19:53:43.365772Z"
- },
- {
-  "id": "lead-8e67c040da",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-shoes",
-  "sourceName": "Meta Ad Library",
-  "brandName": "CSS China Shoes Store: Easy Exchange",
-  "brandId": null,
-  "category": "shoes",
-  "title": "CSS China Shoes Store: Easy Exchange - Fast delivery Cash on delivery all over Pakistan Upgrade your footwear level ! Stylish seasonal collection arrived ! dont",
-  "detail": "Easy Exchange - Fast delivery Cash on delivery all over Pakistan Upgrade your footwear level ! Stylish seasonal collection arrived ! dont miss the season and live well looked in every season CSSONLINESHOP.COM PKR3,700 Clearance Sale 30% OFF Platform lace up sneakers casual 2.5 inches shoes 2794 Shop",
-  "url": "https://www.facebook.com/ads/library/?id=2399032947619193",
-  "discountPercent": 30,
-  "riskyHost": false,
-  "foundAt": "2026-12-02T19:53:43.365772Z"
- },
- {
-  "id": "lead-4181ee8b12",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-shoes",
-  "sourceName": "Meta Ad Library",
-  "brandName": "CSS Pakistan: Who says high heels have to hurt? 🤔 Get the he",
-  "brandId": null,
-  "category": "clothes",
-  "title": "CSS Pakistan: Who says high heels have to hurt? 🤔 Get the height you want with the cloud-like comfort you deserve. From embellished mules to chunky wedge ",
-  "detail": "Who says high heels have to hurt? 🤔 Get the height you want with the cloud-like comfort you deserve. From embellished mules to chunky wedge sneakers and statement rhinestone slippers, we bring you the ultimate fashion upgrade. Perfect for adding that extra sparkle to your casual or party look!✨ CSSO",
-  "url": "https://www.facebook.com/ads/library/?id=1530227495675503",
-  "discountPercent": 30,
-  "riskyHost": false,
-  "foundAt": "2026-12-02T19:53:43.365772Z"
+  "foundAt": "2026-12-03T02:04:05.750006Z"
  },
  {
   "id": "lead-2eb726337d",
@@ -87,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1126819500336212",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-02T19:53:43.365772Z"
+  "foundAt": "2026-12-03T02:04:05.750006Z"
  },
  {
   "id": "lead-4b0ffbe730",
@@ -101,6 +56,21 @@
   "detail": "BOP Calling you to Smash! 50% off on your dine/ take out and home delivery orders. Every Thursday ❤️ SMASHLAHORE.PK Avail 50% OFF Now! Use BOP Card for Discount! See Menu Use BOP Card for Discount! SMASHLAHORE.PK Avail 50% OFF Now! Use BOP Card for Discount! See Menu Use BOP Card for Discount! SMASH",
   "url": "https://www.facebook.com/ads/library/?id=3062255204112043",
   "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-03T02:04:05.750006Z"
+ },
+ {
+  "id": "lead-brand-naheed-9720afa95a",
+  "kind": "deal_lead",
+  "sourceId": "brand-naheed",
+  "sourceName": "Naheed Supermarket",
+  "brandName": "Naheed Supermarket",
+  "brandId": "brand-naheed",
+  "category": "grocery",
+  "title": "Naheed Supermarket website mentions up to 6% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://www.naheed.pk",
+  "discountPercent": 6,
   "riskyHost": false,
   "foundAt": "2026-12-02T19:53:43.365772Z"
  }
