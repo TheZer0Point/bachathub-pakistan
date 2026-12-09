@@ -1,12 +1,1 @@
-[
- {
-  "id": "al-brand-dvago-recovered-202612022150",
-  "sourceId": "brand-dvago",
-  "kind": "recovered",
-  "severity": "low",
-  "title": "Dvago Pharmacy is working again",
-  "description": "Source recovered using method 'html_text'.",
-  "createdAt": "2026-12-02T21:50:24.556648Z",
-  "status": "open"
- }
-]
+[]
