@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-d438a0240c",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 67% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 67,
-  "riskyHost": false,
-  "foundAt": "2026-12-09T07:02:09.442869Z"
- },
- {
   "id": "lead-6bfc8bd18f",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T07:02:09.442869Z"
+  "foundAt": "2026-12-09T13:16:37.230334Z"
  },
  {
   "id": "lead-e787f13d7c",
@@ -42,22 +27,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1159439786728008",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T07:02:09.442869Z"
+  "foundAt": "2026-12-09T13:16:37.230334Z"
  },
  {
-  "id": "lead-8e67c040da",
+  "id": "lead-4181ee8b12",
   "kind": "deal_lead",
   "sourceId": "meta-pk-shoes",
   "sourceName": "Meta Ad Library",
-  "brandName": "CSS China Shoes Store: Easy Exchange",
+  "brandName": "CSS Pakistan: Who says high heels have to hurt? 🤔 Get the he",
   "brandId": null,
-  "category": "shoes",
-  "title": "CSS China Shoes Store: Easy Exchange - Fast delivery Cash on delivery all over Pakistan Upgrade your footwear level ! Stylish seasonal collection arrived ! dont",
-  "detail": "Easy Exchange - Fast delivery Cash on delivery all over Pakistan Upgrade your footwear level ! Stylish seasonal collection arrived ! dont miss the season and live well looked in every season CSSONLINESHOP.COM PKR3,700 Clearance Sale 30% OFF Platform lace up sneakers casual 2.5 inches shoes 2794 Shop",
-  "url": "https://www.facebook.com/ads/library/?id=2399032947619193",
+  "category": "clothes",
+  "title": "CSS Pakistan: Who says high heels have to hurt? 🤔 Get the height you want with the cloud-like comfort you deserve. From embellished mules to chunky wedge ",
+  "detail": "Who says high heels have to hurt? 🤔 Get the height you want with the cloud-like comfort you deserve. From embellished mules to chunky wedge sneakers and statement rhinestone slippers, we bring you the ultimate fashion upgrade. Perfect for adding that extra sparkle to your casual or party look!✨ CSSO",
+  "url": "https://www.facebook.com/ads/library/?id=1530227495675503",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-09T07:02:09.442869Z"
+  "foundAt": "2026-12-09T13:16:37.230334Z"
  },
  {
   "id": "lead-7cf4c598f6",
@@ -72,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T07:02:09.442869Z"
+  "foundAt": "2026-12-09T13:16:37.230334Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -87,7 +72,22 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T07:02:09.442869Z"
+  "foundAt": "2026-12-09T13:16:37.230334Z"
+ },
+ {
+  "id": "lead-98ea7211b4",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-shoes",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Shaal: Buy ANY 5 Pashmina Winter Hijabs & Get 1 COMPLETELY F",
+  "brandId": null,
+  "category": "promo",
+  "title": "Shaal: Buy ANY 5 Pashmina Winter Hijabs & Get 1 COMPLETELY FREE! 🎁❄️ Stay cozy all winter without sacrificing your effortless drape. SHAAL’s Pashmi",
+  "detail": "Buy ANY 5 Pashmina Winter Hijabs & Get 1 COMPLETELY FREE! 🎁❄️ Stay cozy all winter without sacrificing your effortless drape. SHAAL’s Pashmina Winter Hijabs (Regal Paisley & Imperial Floral collections) are soft, warm, and on Winter Clearance right now: ✅ Buy 5, Get 1 FREE across all Pashmina Winter",
+  "url": "https://www.facebook.com/ads/library/?id=2417268502010245",
+  "discountPercent": 12,
+  "riskyHost": false,
+  "foundAt": "2026-12-09T13:16:37.230334Z"
  },
  {
   "id": "lead-a2861cd401",
@@ -102,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1209436515004311",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T07:02:09.442869Z"
+  "foundAt": "2026-12-09T13:16:37.230334Z"
  },
  {
   "id": "lead-446795a225",
@@ -117,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1727085725657725",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T07:02:09.442869Z"
+  "foundAt": "2026-12-09T13:16:37.230334Z"
  },
  {
   "id": "lead-a7125ca7dc",
@@ -131,6 +131,21 @@
   "detail": "TriFit × Meezan Bank Premium fitness, now up to 50% more affordable. Meezan Bank Visa Infinite Debit and Mastercard World Debit Cardholders can enjoy up to 50% OFF on TriFit’s 12-month membership plans, making it easier to invest in a healthier and stronger lifestyle. Book a free club tour and join ",
   "url": "https://www.facebook.com/ads/library/?id=1129565783406404",
   "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-09T13:16:37.230334Z"
+ },
+ {
+  "id": "lead-brand-priceoye-d438a0240c",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 67% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 67,
   "riskyHost": false,
   "foundAt": "2026-12-09T07:02:09.442869Z"
  },
