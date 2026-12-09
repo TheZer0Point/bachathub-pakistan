@@ -1,18 +1,18 @@
 [
  {
-  "id": "lead-6bfc8bd18f",
+  "id": "lead-brand-priceoye-17942b4303",
   "kind": "deal_lead",
-  "sourceId": "meta-pk-flat-sale",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF o",
-  "brandId": null,
-  "category": "clothes",
-  "title": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! ",
-  "detail": "Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! Don't wait. Don't miss out. Shop NOW before it's gone! Shop Online https://unze.com.pk/ Stores https:https://unze.com.pk/pages/stores Call us @ 042 111118693 Text/W",
-  "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
-  "discountPercent": 50,
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 69% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 69,
   "riskyHost": false,
-  "foundAt": "2026-12-09T13:16:37.230334Z"
+  "foundAt": "2026-12-09T19:20:15.897644Z"
  },
  {
   "id": "lead-e787f13d7c",
@@ -27,22 +27,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1159439786728008",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T13:16:37.230334Z"
+  "foundAt": "2026-12-09T19:20:15.897644Z"
  },
  {
-  "id": "lead-4181ee8b12",
+  "id": "lead-8e67c040da",
   "kind": "deal_lead",
   "sourceId": "meta-pk-shoes",
   "sourceName": "Meta Ad Library",
-  "brandName": "CSS Pakistan: Who says high heels have to hurt? 🤔 Get the he",
+  "brandName": "CSS China Shoes Store: Easy Exchange",
   "brandId": null,
-  "category": "clothes",
-  "title": "CSS Pakistan: Who says high heels have to hurt? 🤔 Get the height you want with the cloud-like comfort you deserve. From embellished mules to chunky wedge ",
-  "detail": "Who says high heels have to hurt? 🤔 Get the height you want with the cloud-like comfort you deserve. From embellished mules to chunky wedge sneakers and statement rhinestone slippers, we bring you the ultimate fashion upgrade. Perfect for adding that extra sparkle to your casual or party look!✨ CSSO",
-  "url": "https://www.facebook.com/ads/library/?id=1530227495675503",
+  "category": "shoes",
+  "title": "CSS China Shoes Store: Easy Exchange - Fast delivery Cash on delivery all over Pakistan Upgrade your footwear level ! Stylish seasonal collection arrived ! dont",
+  "detail": "Easy Exchange - Fast delivery Cash on delivery all over Pakistan Upgrade your footwear level ! Stylish seasonal collection arrived ! dont miss the season and live well looked in every season CSSONLINESHOP.COM PKR3,700 Clearance Sale 30% OFF Platform lace up sneakers casual 2.5 inches shoes 2794 Shop",
+  "url": "https://www.facebook.com/ads/library/?id=2399032947619193",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-09T13:16:37.230334Z"
+  "foundAt": "2026-12-09T19:20:15.897644Z"
  },
  {
   "id": "lead-7cf4c598f6",
@@ -57,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T13:16:37.230334Z"
+  "foundAt": "2026-12-09T19:20:15.897644Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -72,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T13:16:37.230334Z"
+  "foundAt": "2026-12-09T19:20:15.897644Z"
  },
  {
   "id": "lead-98ea7211b4",
@@ -87,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2417268502010245",
   "discountPercent": 12,
   "riskyHost": false,
-  "foundAt": "2026-12-09T13:16:37.230334Z"
+  "foundAt": "2026-12-09T19:20:15.897644Z"
  },
  {
   "id": "lead-a2861cd401",
@@ -102,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1209436515004311",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T13:16:37.230334Z"
+  "foundAt": "2026-12-09T19:20:15.897644Z"
  },
  {
   "id": "lead-446795a225",
@@ -117,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1727085725657725",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T13:16:37.230334Z"
+  "foundAt": "2026-12-09T19:20:15.897644Z"
  },
  {
   "id": "lead-a7125ca7dc",
@@ -132,22 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1129565783406404",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-09T13:16:37.230334Z"
- },
- {
-  "id": "lead-brand-priceoye-d438a0240c",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 67% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 67,
-  "riskyHost": false,
-  "foundAt": "2026-12-09T07:02:09.442869Z"
+  "foundAt": "2026-12-09T19:20:15.897644Z"
  },
  {
   "id": "lead-brand-naheed-57faf026fc",
