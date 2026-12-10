@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-b2724cc5b8",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 64% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 64,
-  "riskyHost": false,
-  "foundAt": "2026-12-10T19:00:30.677858Z"
- },
- {
   "id": "lead-6bfc8bd18f",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T13:41:52.681783Z"
+  "foundAt": "2026-12-10T19:57:56.176199Z"
  },
  {
   "id": "lead-e787f13d7c",
@@ -42,22 +27,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159439786728008",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T13:41:52.681783Z"
- },
- {
-  "id": "lead-8e67c040da",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-shoes",
-  "sourceName": "Meta Ad Library",
-  "brandName": "CSS China Shoes Store: Easy Exchange",
-  "brandId": null,
-  "category": "shoes",
-  "title": "CSS China Shoes Store: Easy Exchange - Fast delivery Cash on delivery all over Pakistan Upgrade your footwear level ! Stylish seasonal collection arrived ! dont",
-  "detail": "Easy Exchange - Fast delivery Cash on delivery all over Pakistan Upgrade your footwear level ! Stylish seasonal collection arrived ! dont miss the season and live well looked in every season CSSONLINESHOP.COM PKR3,700 Clearance Sale 30% OFF Platform lace up sneakers casual 2.5 inches shoes 2794 Shop",
-  "url": "https://www.facebook.com/ads/library/?id=2399032947619193",
-  "discountPercent": 30,
-  "riskyHost": false,
-  "foundAt": "2026-12-10T13:41:52.681783Z"
+  "foundAt": "2026-12-10T19:57:56.176199Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -72,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T13:41:52.681783Z"
+  "foundAt": "2026-12-10T19:57:56.176199Z"
  },
  {
   "id": "lead-7cf4c598f6",
@@ -87,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T13:41:52.681783Z"
+  "foundAt": "2026-12-10T19:57:56.176199Z"
  },
  {
   "id": "lead-98ea7211b4",
@@ -102,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2417268502010245",
   "discountPercent": 12,
   "riskyHost": false,
-  "foundAt": "2026-12-10T13:41:52.681783Z"
+  "foundAt": "2026-12-10T19:57:56.176199Z"
  },
  {
   "id": "lead-a2861cd401",
@@ -117,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1209436515004311",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T13:41:52.681783Z"
+  "foundAt": "2026-12-10T19:57:56.176199Z"
  },
  {
   "id": "lead-446795a225",
@@ -132,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1727085725657725",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T13:41:52.681783Z"
+  "foundAt": "2026-12-10T19:57:56.176199Z"
  },
  {
   "id": "lead-a7125ca7dc",
@@ -147,7 +117,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1129565783406404",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T13:41:52.681783Z"
+  "foundAt": "2026-12-10T19:57:56.176199Z"
+ },
+ {
+  "id": "lead-brand-priceoye-b2724cc5b8",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 64% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 64,
+  "riskyHost": false,
+  "foundAt": "2026-12-10T19:00:30.677858Z"
  },
  {
   "id": "lead-brand-naheed-74a71114c0",
