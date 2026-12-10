@@ -1,5 +1,50 @@
 [
  {
+  "id": "lead-brand-naheed-74a71114c0",
+  "kind": "deal_lead",
+  "sourceId": "brand-naheed",
+  "sourceName": "Naheed Supermarket",
+  "brandName": "Naheed Supermarket",
+  "brandId": "brand-naheed",
+  "category": "grocery",
+  "title": "Naheed Supermarket website mentions up to 60% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://www.naheed.pk",
+  "discountPercent": 60,
+  "riskyHost": false,
+  "foundAt": "2026-12-10T07:22:04.733841Z"
+ },
+ {
+  "id": "lead-brand-priceoye-d438a0240c",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 67% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 67,
+  "riskyHost": false,
+  "foundAt": "2026-12-10T07:22:04.733841Z"
+ },
+ {
+  "id": "lead-6bfc8bd18f",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-flat-sale",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF o",
+  "brandId": null,
+  "category": "clothes",
+  "title": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! ",
+  "detail": "Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! Don't wait. Don't miss out. Shop NOW before it's gone! Shop Online https://unze.com.pk/ Stores https:https://unze.com.pk/pages/stores Call us @ 042 111118693 Text/W",
+  "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-10T07:22:04.733841Z"
+ },
+ {
   "id": "lead-e787f13d7c",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -12,37 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159439786728008",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T01:21:40.127388Z"
- },
- {
-  "id": "lead-4181ee8b12",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-shoes",
-  "sourceName": "Meta Ad Library",
-  "brandName": "CSS Pakistan: Who says high heels have to hurt? 🤔 Get the he",
-  "brandId": null,
-  "category": "clothes",
-  "title": "CSS Pakistan: Who says high heels have to hurt? 🤔 Get the height you want with the cloud-like comfort you deserve. From embellished mules to chunky wedge ",
-  "detail": "Who says high heels have to hurt? 🤔 Get the height you want with the cloud-like comfort you deserve. From embellished mules to chunky wedge sneakers and statement rhinestone slippers, we bring you the ultimate fashion upgrade. Perfect for adding that extra sparkle to your casual or party look!✨ CSSO",
-  "url": "https://www.facebook.com/ads/library/?id=1530227495675503",
-  "discountPercent": 30,
-  "riskyHost": false,
-  "foundAt": "2026-12-10T01:21:40.127388Z"
- },
- {
-  "id": "lead-7cf4c598f6",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-shoes",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Mojari: 🔥 The Sale You've Been Waiting For Is LIVE! Step int",
-  "brandId": null,
-  "category": "shoes",
-  "title": "Mojari: 🔥 The Sale You've Been Waiting For Is LIVE! Step into tradition with stunning Mojari styles at unbeatable prices. Enjoy UP TO 50% OFF this 1",
-  "detail": "🔥 The Sale You've Been Waiting For Is LIVE! Step into tradition with stunning Mojari styles at unbeatable prices. Enjoy UP TO 50% OFF this 11.11 Sale! ✨ Your favourite styles, now at irresistible prices. 🛍️ Shop Now Before Your Favourite Pair Sells Out! MOJARI.COM.PK 𝟏𝟏.𝟏𝟏 𝐒𝐚𝐥𝐞 – 𝐔𝐩 𝐭𝐨 𝟓𝟎% 𝐎𝐅𝐅 Buy w",
-  "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-10T01:21:40.127388Z"
+  "foundAt": "2026-12-10T07:22:04.733841Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -57,7 +72,22 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T01:21:40.127388Z"
+  "foundAt": "2026-12-10T07:22:04.733841Z"
+ },
+ {
+  "id": "lead-7cf4c598f6",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-shoes",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Mojari: 🔥 The Sale You've Been Waiting For Is LIVE! Step int",
+  "brandId": null,
+  "category": "shoes",
+  "title": "Mojari: 🔥 The Sale You've Been Waiting For Is LIVE! Step into tradition with stunning Mojari styles at unbeatable prices. Enjoy UP TO 50% OFF this 1",
+  "detail": "🔥 The Sale You've Been Waiting For Is LIVE! Step into tradition with stunning Mojari styles at unbeatable prices. Enjoy UP TO 50% OFF this 11.11 Sale! ✨ Your favourite styles, now at irresistible prices. 🛍️ Shop Now Before Your Favourite Pair Sells Out! MOJARI.COM.PK 𝟏𝟏.𝟏𝟏 𝐒𝐚𝐥𝐞 – 𝐔𝐩 𝐭𝐨 𝟓𝟎% 𝐎𝐅𝐅 Buy w",
+  "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-10T07:22:04.733841Z"
  },
  {
   "id": "lead-98ea7211b4",
@@ -72,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2417268502010245",
   "discountPercent": 12,
   "riskyHost": false,
-  "foundAt": "2026-12-10T01:21:40.127388Z"
+  "foundAt": "2026-12-10T07:22:04.733841Z"
  },
  {
   "id": "lead-a2861cd401",
@@ -87,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1209436515004311",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T01:21:40.127388Z"
+  "foundAt": "2026-12-10T07:22:04.733841Z"
  },
  {
   "id": "lead-446795a225",
@@ -102,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1727085725657725",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T01:21:40.127388Z"
+  "foundAt": "2026-12-10T07:22:04.733841Z"
  },
  {
   "id": "lead-a7125ca7dc",
@@ -117,36 +147,6 @@
   "url": "https://www.facebook.com/ads/library/?id=1129565783406404",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-10T01:21:40.127388Z"
- },
- {
-  "id": "lead-brand-priceoye-17942b4303",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 69% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 69,
-  "riskyHost": false,
-  "foundAt": "2026-12-09T19:20:15.897644Z"
- },
- {
-  "id": "lead-brand-naheed-57faf026fc",
-  "kind": "deal_lead",
-  "sourceId": "brand-naheed",
-  "sourceName": "Naheed Supermarket",
-  "brandName": "Naheed Supermarket",
-  "brandId": "brand-naheed",
-  "category": "grocery",
-  "title": "Naheed Supermarket website mentions up to 41% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://www.naheed.pk",
-  "discountPercent": 41,
-  "riskyHost": false,
-  "foundAt": "2026-12-03T14:29:38.451414Z"
+  "foundAt": "2026-12-10T07:22:04.733841Z"
  }
 ]
