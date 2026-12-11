@@ -1,1 +1,12 @@
-[]
+[
+ {
+  "id": "al-meta-pk-grocery-recovered-202612112058",
+  "sourceId": "meta-pk-grocery",
+  "kind": "recovered",
+  "severity": "low",
+  "title": "Meta Ad Library — PK Supermarket Offers is working again",
+  "description": "Source recovered using method 'headless_browser'.",
+  "createdAt": "2026-12-11T20:58:38.787363Z",
+  "status": "open"
+ }
+]
