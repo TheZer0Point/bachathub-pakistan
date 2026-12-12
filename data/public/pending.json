@@ -12,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-12T03:15:54.554666Z"
+  "foundAt": "2026-12-12T09:31:18.324148Z"
  },
  {
   "id": "lead-e787f13d7c",
@@ -27,7 +27,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159439786728008",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-12T03:15:54.554666Z"
+  "foundAt": "2026-12-12T09:31:18.324148Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -42,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-12T03:15:54.554666Z"
+  "foundAt": "2026-12-12T09:31:18.324148Z"
  },
  {
   "id": "lead-7cf4c598f6",
@@ -57,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-12T03:15:54.554666Z"
+  "foundAt": "2026-12-12T09:31:18.324148Z"
  },
  {
   "id": "lead-98ea7211b4",
@@ -72,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2417268502010245",
   "discountPercent": 12,
   "riskyHost": false,
-  "foundAt": "2026-12-12T03:15:54.554666Z"
+  "foundAt": "2026-12-12T09:31:18.324148Z"
  },
  {
   "id": "lead-d02d3c5d61",
@@ -87,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1221773646844726",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-12T03:15:54.554666Z"
+  "foundAt": "2026-12-12T09:31:18.324148Z"
  },
  {
   "id": "lead-a2861cd401",
@@ -102,22 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1209436515004311",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-12T03:15:54.554666Z"
- },
- {
-  "id": "lead-446795a225",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-banks",
-  "sourceName": "Meta Ad Library",
-  "brandName": "JS Bank: Good food, great deals! 🍽️💙 Enjoy up to 50% off at ",
-  "brandId": null,
-  "category": "food",
-  "title": "JS Bank: Good food, great deals! 🍽️💙 Enjoy up to 50% off at your favourite food spots when you dine with your JS Bank Credit Cards. More reasons to e",
-  "detail": "Good food, great deals! 🍽️💙 Enjoy up to 50% off at your favourite food spots when you dine with your JS Bank Credit Cards. More reasons to eat out and make every experience rewarding! Check out more discounts here: www.jsbl.com/discount-n-promotions/ In case you are not satisfied with our response, ",
-  "url": "https://www.facebook.com/ads/library/?id=1727085725657725",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-12T03:15:54.554666Z"
+  "foundAt": "2026-12-12T09:31:18.324148Z"
  },
  {
   "id": "lead-a7125ca7dc",
@@ -132,7 +117,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1129565783406404",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-12T03:15:54.554666Z"
+  "foundAt": "2026-12-12T09:31:18.324148Z"
+ },
+ {
+  "id": "lead-446795a225",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "JS Bank: Good food, great deals! 🍽️💙 Enjoy up to 50% off at ",
+  "brandId": null,
+  "category": "food",
+  "title": "JS Bank: Good food, great deals! 🍽️💙 Enjoy up to 50% off at your favourite food spots when you dine with your JS Bank Credit Cards. More reasons to e",
+  "detail": "Good food, great deals! 🍽️💙 Enjoy up to 50% off at your favourite food spots when you dine with your JS Bank Credit Cards. More reasons to eat out and make every experience rewarding! Check out more discounts here: www.jsbl.com/discount-n-promotions/ In case you are not satisfied with our response, ",
+  "url": "https://www.facebook.com/ads/library/?id=1727085725657725",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-12T09:31:18.324148Z"
  },
  {
   "id": "lead-brand-priceoye-02e73171b5",
