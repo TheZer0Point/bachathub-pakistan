@@ -1,5 +1,15 @@
 [
  {
+  "id": "al-meta-pk-grocery-failing-202612140453",
+  "sourceId": "meta-pk-grocery",
+  "kind": "failing",
+  "severity": "low",
+  "title": "Scraper: Meta Ad Library — PK Supermarket Offers failed 3 times in a row",
+  "description": "All fallback methods failed. Last error: no ads visible (login wall or empty). Last good data is kept for 72h. Source paused for 6h, then retried automatically. URL: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PK&q=supermarket%20discount%20pakistan&search_type=keyword_unordered",
+  "createdAt": "2026-12-14T04:53:43.597054Z",
+  "status": "open"
+ },
+ {
   "id": "al-meta-pk-grocery-recovered-202612112058",
   "sourceId": "meta-pk-grocery",
   "kind": "recovered",
