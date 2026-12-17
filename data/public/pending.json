@@ -1,35 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-85d7613381",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 79% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk/sale",
-  "discountPercent": 79,
-  "riskyHost": false,
-  "foundAt": "2026-12-17T08:03:36.178654Z"
- },
- {
-  "id": "lead-6bfc8bd18f",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-flat-sale",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF o",
-  "brandId": null,
-  "category": "clothes",
-  "title": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! ",
-  "detail": "Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! Don't wait. Don't miss out. Shop NOW before it's gone! Shop Online https://unze.com.pk/ Stores https:https://unze.com.pk/pages/stores Call us @ 042 111118693 Text/W",
-  "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-17T08:03:36.178654Z"
- },
- {
   "id": "lead-e787f13d7c",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -42,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159439786728008",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T08:03:36.178654Z"
+  "foundAt": "2026-12-17T14:23:49.641756Z"
  },
  {
   "id": "lead-06259c43ea",
@@ -52,12 +22,12 @@
   "brandName": "Kayseria",
   "brandId": "brand-kayseria",
   "category": "clothes",
-  "title": "Kayseria: Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR4,232 Shop Now",
-  "detail": "Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR4,232 Shop Now (ad started 03 Dec 2026)",
+  "title": "Kayseria: Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now",
+  "detail": "Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now (ad started 03 Dec 2026)",
   "url": "https://www.facebook.com/ads/library/?id=1850021082979323",
   "discountPercent": 20,
   "riskyHost": false,
-  "foundAt": "2026-12-17T08:03:36.178654Z"
+  "foundAt": "2026-12-17T14:23:49.641756Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -72,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T08:03:36.178654Z"
+  "foundAt": "2026-12-17T14:23:49.641756Z"
  },
  {
   "id": "lead-d02d3c5d61",
@@ -87,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1221773646844726",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-17T08:03:36.178654Z"
+  "foundAt": "2026-12-17T14:23:49.641756Z"
  },
  {
   "id": "lead-7cf4c598f6",
@@ -102,22 +72,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T08:03:36.178654Z"
+  "foundAt": "2026-12-17T14:23:49.641756Z"
  },
  {
-  "id": "lead-a2861cd401",
+  "id": "lead-21db7ae7ad",
   "kind": "deal_lead",
   "sourceId": "meta-pk-banks",
   "sourceName": "Meta Ad Library",
-  "brandName": "Bank AL Habib Limited: Your usual order or a new café to try",
+  "brandName": "Bank AL Habib Limited: Get extra glow with extra savings at ",
   "brandId": null,
   "category": "promo",
-  "title": "Bank AL Habib Limited: Your usual order or a new café to try? Enjoy 50% off from 1st to 31st December 2026 when you pay with your AL Habib Signature, Platinum D",
-  "detail": "Your usual order or a new café to try? Enjoy 50% off from 1st to 31st December 2026 when you pay with your AL Habib Signature, Platinum Debit Card and Mastercard Platinum Credit Card. - The discount is capped at PKR 3,000 per transaction, per card, per day at each merchant. - You can use the offer u",
-  "url": "https://www.facebook.com/ads/library/?id=1209436515004311",
+  "title": "Bank AL Habib Limited: Get extra glow with extra savings at browbar.pk. Enjoy up to 50% off with your Bank AL Habib Cards. - 50% discount on AL Habib Signature ",
+  "detail": "Get extra glow with extra savings at browbar.pk. Enjoy up to 50% off with your Bank AL Habib Cards. - 50% discount on AL Habib Signature Debit Card and Mastercard Platinum Credit Card, with a cap of PKR 5,000. - 40% discount on AL Habib Platinum Debit Card, with a cap of PKR 4,000. - 30% discount on",
+  "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T08:03:36.178654Z"
+  "foundAt": "2026-12-17T14:23:49.641756Z"
  },
  {
   "id": "lead-a7125ca7dc",
@@ -132,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1129565783406404",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T08:03:36.178654Z"
+  "foundAt": "2026-12-17T14:23:49.641756Z"
  },
  {
   "id": "lead-446795a225",
@@ -146,6 +116,21 @@
   "detail": "Good food, great deals! 🍽️💙 Enjoy up to 50% off at your favourite food spots when you dine with your JS Bank Credit Cards. More reasons to eat out and make every experience rewarding! Check out more discounts here: www.jsbl.com/discount-n-promotions/ In case you are not satisfied with our response, ",
   "url": "https://www.facebook.com/ads/library/?id=1727085725657725",
   "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-17T14:23:49.641756Z"
+ },
+ {
+  "id": "lead-brand-priceoye-85d7613381",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 79% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk/sale",
+  "discountPercent": 79,
   "riskyHost": false,
   "foundAt": "2026-12-17T08:03:36.178654Z"
  },
