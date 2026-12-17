@@ -1,18 +1,18 @@
 [
  {
-  "id": "lead-brand-priceoye-bd49d3cea4",
+  "id": "lead-brand-priceoye-2a89d0e812",
   "kind": "deal_lead",
   "sourceId": "brand-priceoye",
   "sourceName": "PriceOye",
   "brandName": "PriceOye",
   "brandId": "brand-priceoye",
   "category": "mobiles",
-  "title": "PriceOye website mentions up to 61% off",
+  "title": "PriceOye website mentions up to 62% off",
   "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 61,
+  "url": "https://priceoye.pk/sale",
+  "discountPercent": 62,
   "riskyHost": false,
-  "foundAt": "2026-12-17T19:14:32.755148Z"
+  "foundAt": "2026-12-17T20:44:07.660413Z"
  },
  {
   "id": "lead-e787f13d7c",
@@ -27,7 +27,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159439786728008",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T14:23:49.641756Z"
+  "foundAt": "2026-12-17T20:44:07.660413Z"
  },
  {
   "id": "lead-06259c43ea",
@@ -37,12 +37,27 @@
   "brandName": "Kayseria",
   "brandId": "brand-kayseria",
   "category": "clothes",
-  "title": "Kayseria: Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now",
-  "detail": "Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now (ad started 03 Dec 2026)",
+  "title": "Kayseria: Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR4,232 Shop Now",
+  "detail": "Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR4,232 Shop Now (ad started 03 Dec 2026)",
   "url": "https://www.facebook.com/ads/library/?id=1850021082979323",
   "discountPercent": 20,
   "riskyHost": false,
-  "foundAt": "2026-12-17T14:23:49.641756Z"
+  "foundAt": "2026-12-17T20:44:07.660413Z"
+ },
+ {
+  "id": "lead-05c5451f13",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-flat-sale",
+  "sourceName": "Meta Ad Library",
+  "brandName": "FUROR: It's time to upgrade your lineup! Enjoy FLAT 30% OFF ",
+  "brandId": null,
+  "category": "health",
+  "title": "FUROR: It's time to upgrade your lineup! Enjoy FLAT 30% OFF across the entire collection in our November Sale. Product codes: FMTSS6-008 FMTJ6-015 ",
+  "detail": "It's time to upgrade your lineup! Enjoy FLAT 30% OFF across the entire collection in our November Sale. Product codes: FMTSS6-008 FMTJ6-015 FMTJS6-001 FMTJ6-013 Available at your nearest outlet or online at furorjeans.com #furor #furorjeans #novembersale #men Sorry, we're having trouble playing this",
+  "url": "https://www.facebook.com/ads/library/?id=1457051419142439",
+  "discountPercent": 30,
+  "riskyHost": false,
+  "foundAt": "2026-12-17T20:44:07.660413Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -57,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T14:23:49.641756Z"
+  "foundAt": "2026-12-17T20:44:07.660413Z"
  },
  {
   "id": "lead-d02d3c5d61",
@@ -72,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1221773646844726",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-17T14:23:49.641756Z"
+  "foundAt": "2026-12-17T20:44:07.660413Z"
  },
  {
   "id": "lead-7cf4c598f6",
@@ -87,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T14:23:49.641756Z"
+  "foundAt": "2026-12-17T20:44:07.660413Z"
  },
  {
   "id": "lead-21db7ae7ad",
@@ -102,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T14:23:49.641756Z"
+  "foundAt": "2026-12-17T20:44:07.660413Z"
  },
  {
   "id": "lead-a7125ca7dc",
@@ -117,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1129565783406404",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T14:23:49.641756Z"
+  "foundAt": "2026-12-17T20:44:07.660413Z"
  },
  {
   "id": "lead-446795a225",
@@ -132,22 +147,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1727085725657725",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-17T14:23:49.641756Z"
+  "foundAt": "2026-12-17T20:44:07.660413Z"
  },
  {
-  "id": "lead-brand-priceoye-85d7613381",
+  "id": "lead-brand-priceoye-bd49d3cea4",
   "kind": "deal_lead",
   "sourceId": "brand-priceoye",
   "sourceName": "PriceOye",
   "brandName": "PriceOye",
   "brandId": "brand-priceoye",
   "category": "mobiles",
-  "title": "PriceOye website mentions up to 79% off",
+  "title": "PriceOye website mentions up to 61% off",
   "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk/sale",
-  "discountPercent": 79,
+  "url": "https://priceoye.pk",
+  "discountPercent": 61,
   "riskyHost": false,
-  "foundAt": "2026-12-17T08:03:36.178654Z"
+  "foundAt": "2026-12-17T19:14:32.755148Z"
  },
  {
   "id": "lead-brand-naheed-57faf026fc",
