@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-a96113f4d8",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 66% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 66,
-  "riskyHost": false,
-  "foundAt": "2026-12-18T06:55:40.171977Z"
- },
- {
   "id": "lead-6bfc8bd18f",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-18T03:30:29.899480Z"
+  "foundAt": "2026-12-18T09:47:54.549889Z"
+ },
+ {
+  "id": "lead-f24042801a",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-flat-sale",
+  "sourceName": "Meta Ad Library",
+  "brandName": "SYNCC: Cold weather. Hot deals. ❄️ The WINTER CLEARANCE is o",
+  "brandId": null,
+  "category": "clothes",
+  "title": "SYNCC: Cold weather. Hot deals. ❄️ The WINTER CLEARANCE is officially here! Get your winter fits sorted with FLAT 30% OFF on your favorites. Online",
+  "detail": "Cold weather. Hot deals. ❄️ The WINTER CLEARANCE is officially here! Get your winter fits sorted with FLAT 30% OFF on your favorites. Online: 15th Dec | 4 PM In-stores: 16th Dec Your wishlist called. It's time to check out: wearsyncc.com [SYNCC, statement handbags, elevated essentials, city chic, ev",
+  "url": "https://www.facebook.com/ads/library/?id=1843716753546391",
+  "discountPercent": 30,
+  "riskyHost": false,
+  "foundAt": "2026-12-18T09:47:54.549889Z"
  },
  {
   "id": "lead-e787f13d7c",
@@ -42,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159439786728008",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-18T03:30:29.899480Z"
+  "foundAt": "2026-12-18T09:47:54.549889Z"
  },
  {
   "id": "lead-06259c43ea",
@@ -52,12 +52,12 @@
   "brandName": "Kayseria",
   "brandId": "brand-kayseria",
   "category": "clothes",
-  "title": "Kayseria: Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR5,592 Shop Now",
-  "detail": "Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR5,592 Shop Now (ad started 03 Dec 2026)",
+  "title": "Kayseria: Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now",
+  "detail": "Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now (ad started 03 Dec 2026)",
   "url": "https://www.facebook.com/ads/library/?id=1850021082979323",
   "discountPercent": 20,
   "riskyHost": false,
-  "foundAt": "2026-12-18T03:30:29.899480Z"
+  "foundAt": "2026-12-18T09:47:54.549889Z"
  },
  {
   "id": "lead-05c5451f13",
@@ -72,22 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1457051419142439",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-18T03:30:29.899480Z"
- },
- {
-  "id": "lead-dd1065a985",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-shoes",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Zapatla: Discover effortless style and everyday comfort with",
-  "brandId": null,
-  "category": "shoes",
-  "title": "Zapatla: Discover effortless style and everyday comfort with Zapatla’s curated collection of women shoes in Pakistan. From sleek ladies flats and cus",
-  "detail": "Discover effortless style and everyday comfort with Zapatla’s curated collection of women shoes in Pakistan. From sleek ladies flats and cushioned comfort footwear to elegant mules and block heels, every pair is crafted to elevate your wardrobe without stretching your budget. Enjoy 20% to 50% off ac",
-  "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-18T03:30:29.899480Z"
+  "foundAt": "2026-12-18T09:47:54.549889Z"
  },
  {
   "id": "lead-d02d3c5d61",
@@ -102,7 +87,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1221773646844726",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-18T03:30:29.899480Z"
+  "foundAt": "2026-12-18T09:47:54.549889Z"
+ },
+ {
+  "id": "lead-dd1065a985",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-shoes",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Zapatla: Discover effortless style and everyday comfort with",
+  "brandId": null,
+  "category": "shoes",
+  "title": "Zapatla: Discover effortless style and everyday comfort with Zapatla’s curated collection of women shoes in Pakistan. From sleek ladies flats and cus",
+  "detail": "Discover effortless style and everyday comfort with Zapatla’s curated collection of women shoes in Pakistan. From sleek ladies flats and cushioned comfort footwear to elegant mules and block heels, every pair is crafted to elevate your wardrobe without stretching your budget. Enjoy 20% to 50% off ac",
+  "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-18T09:47:54.549889Z"
  },
  {
   "id": "lead-7cf4c598f6",
@@ -117,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-18T03:30:29.899480Z"
+  "foundAt": "2026-12-18T09:47:54.549889Z"
  },
  {
   "id": "lead-21db7ae7ad",
@@ -132,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-18T03:30:29.899480Z"
+  "foundAt": "2026-12-18T09:47:54.549889Z"
  },
  {
   "id": "lead-a7125ca7dc",
@@ -147,22 +147,37 @@
   "url": "https://www.facebook.com/ads/library/?id=1129565783406404",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-18T03:30:29.899480Z"
+  "foundAt": "2026-12-18T09:47:54.549889Z"
  },
  {
-  "id": "lead-446795a225",
+  "id": "lead-f4b1f5e5a0",
   "kind": "deal_lead",
   "sourceId": "meta-pk-banks",
   "sourceName": "Meta Ad Library",
-  "brandName": "JS Bank: Good food, great deals! 🍽️💙 Enjoy up to 50% off at ",
+  "brandName": "JS Bank: Why wait for the weekend to treat yourself? 🍽️ Enjo",
   "brandId": null,
   "category": "food",
-  "title": "JS Bank: Good food, great deals! 🍽️💙 Enjoy up to 50% off at your favourite food spots when you dine with your JS Bank Credit Cards. More reasons to e",
-  "detail": "Good food, great deals! 🍽️💙 Enjoy up to 50% off at your favourite food spots when you dine with your JS Bank Credit Cards. More reasons to eat out and make every experience rewarding! Check out more discounts here: www.jsbl.com/discount-n-promotions/ In case you are not satisfied with our response, ",
-  "url": "https://www.facebook.com/ads/library/?id=1727085725657725",
+  "title": "JS Bank: Why wait for the weekend to treat yourself? 🍽️ Enjoy up to 50% off at selected dining spots with your JS Card. Check out more discounts here",
+  "detail": "Why wait for the weekend to treat yourself? 🍽️ Enjoy up to 50% off at selected dining spots with your JS Card. Check out more discounts here: www.jsbl.com/discount-n-promotions/ In case you are not satisfied with our response, you may also register your complaint at 'Sunwai' via: https://sunwai.sbp.",
+  "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-18T03:30:29.899480Z"
+  "foundAt": "2026-12-18T09:47:54.549889Z"
+ },
+ {
+  "id": "lead-brand-priceoye-a96113f4d8",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 66% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 66,
+  "riskyHost": false,
+  "foundAt": "2026-12-18T06:55:40.171977Z"
  },
  {
   "id": "lead-brand-priceoye-2a89d0e812",

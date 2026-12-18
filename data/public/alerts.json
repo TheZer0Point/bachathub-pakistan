@@ -1,5 +1,15 @@
 [
  {
+  "id": "al-meta-pk-multan-recovered-202612180947",
+  "sourceId": "meta-pk-multan",
+  "kind": "recovered",
+  "severity": "low",
+  "title": "Meta Ad Library — Multan & South Punjab is working again",
+  "description": "Source recovered using method 'headless_browser'.",
+  "createdAt": "2026-12-18T09:47:54.549889Z",
+  "status": "open"
+ },
+ {
   "id": "al-meta-pk-grocery-failing-202612140453",
   "sourceId": "meta-pk-grocery",
   "kind": "failing",
