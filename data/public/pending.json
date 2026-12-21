@@ -1,33 +1,18 @@
 [
  {
-  "id": "lead-brand-priceoye-e6ff9af645",
+  "id": "lead-brand-priceoye-390318c39a",
   "kind": "deal_lead",
   "sourceId": "brand-priceoye",
   "sourceName": "PriceOye",
   "brandName": "PriceOye",
   "brandId": "brand-priceoye",
   "category": "mobiles",
-  "title": "PriceOye website mentions up to 63% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 63,
-  "riskyHost": false,
-  "foundAt": "2026-12-21T07:48:33.397531Z"
- },
- {
-  "id": "lead-brand-priceoye-3eb34fe41e",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 65% off",
+  "title": "PriceOye website mentions up to 64% off",
   "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
   "url": "https://priceoye.pk/sale",
-  "discountPercent": 65,
+  "discountPercent": 64,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
  },
  {
   "id": "lead-6bfc8bd18f",
@@ -42,7 +27,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
  },
  {
   "id": "lead-06259c43ea",
@@ -52,12 +37,12 @@
   "brandName": "Kayseria",
   "brandId": "brand-kayseria",
   "category": "clothes",
-  "title": "Kayseria: Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR7,592 Shop Now",
-  "detail": "Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR7,592 Shop Now (ad started 03 Dec 2026)",
+  "title": "Kayseria: Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now",
+  "detail": "Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now (ad started 03 Dec 2026)",
   "url": "https://www.facebook.com/ads/library/?id=1850021082979323",
   "discountPercent": 20,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
  },
  {
   "id": "lead-73b577f5e3",
@@ -72,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1889362582058862",
   "discountPercent": 21,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
  },
  {
   "id": "lead-e5d4c1ada2",
@@ -87,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1484584659716692",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
  },
  {
   "id": "lead-d02d3c5d61",
@@ -102,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1221773646844726",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -117,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
  },
  {
   "id": "lead-7cf4c598f6",
@@ -132,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
  },
  {
   "id": "lead-21db7ae7ad",
@@ -147,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
  },
  {
   "id": "lead-a7125ca7dc",
@@ -162,7 +147,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1129565783406404",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
  },
  {
   "id": "lead-f4b1f5e5a0",
@@ -177,7 +162,22 @@
   "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T07:16:36.925802Z"
+  "foundAt": "2026-12-21T13:45:37.250376Z"
+ },
+ {
+  "id": "lead-brand-priceoye-e6ff9af645",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 63% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 63,
+  "riskyHost": false,
+  "foundAt": "2026-12-21T07:48:33.397531Z"
  },
  {
   "id": "lead-brand-naheed-57faf026fc",
