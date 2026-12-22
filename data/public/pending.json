@@ -1,5 +1,50 @@
 [
  {
+  "id": "lead-6bfc8bd18f",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-flat-sale",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF o",
+  "brandId": null,
+  "category": "clothes",
+  "title": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! ",
+  "detail": "Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! Don't wait. Don't miss out. Shop NOW before it's gone! Shop Online https://unze.com.pk/ Stores https:https://unze.com.pk/pages/stores Call us @ 042 111118693 Text/W",
+  "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-22T02:23:23.358310Z"
+ },
+ {
+  "id": "lead-06259c43ea",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-flat-sale",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Kayseria",
+  "brandId": "brand-kayseria",
+  "category": "clothes",
+  "title": "Kayseria: Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now",
+  "detail": "Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now (ad started 03 Dec 2026)",
+  "url": "https://www.facebook.com/ads/library/?id=1850021082979323",
+  "discountPercent": 20,
+  "riskyHost": false,
+  "foundAt": "2026-12-22T02:23:23.358310Z"
+ },
+ {
+  "id": "lead-e5d4c1ada2",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-flat-sale",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Rollover Kids Company: 𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winte",
+  "brandId": null,
+  "category": "promo",
+  "title": "Rollover Kids Company: 𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winter styles for your little ones, for less. Shop their favourite hoodies, sweatshirts, jackets, coats &",
+  "detail": "𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winter styles for your little ones, for less. Shop their favourite hoodies, sweatshirts, jackets, coats & co-ords at FLAT 50% OFF. (ad started 15 Dec 2026)",
+  "url": "https://www.facebook.com/ads/library/?id=1484584659716692",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-22T02:23:23.358310Z"
+ },
+ {
   "id": "lead-d02d3c5d61",
   "kind": "deal_lead",
   "sourceId": "meta-pk-shoes",
@@ -12,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1221773646844726",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-21T20:03:43.313231Z"
+  "foundAt": "2026-12-22T02:23:23.358310Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -27,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T20:03:43.313231Z"
+  "foundAt": "2026-12-22T02:23:23.358310Z"
  },
  {
   "id": "lead-7cf4c598f6",
@@ -42,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T20:03:43.313231Z"
+  "foundAt": "2026-12-22T02:23:23.358310Z"
  },
  {
   "id": "lead-21db7ae7ad",
@@ -57,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T20:03:43.313231Z"
+  "foundAt": "2026-12-22T02:23:23.358310Z"
  },
  {
   "id": "lead-a7125ca7dc",
@@ -72,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1129565783406404",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T20:03:43.313231Z"
+  "foundAt": "2026-12-22T02:23:23.358310Z"
  },
  {
   "id": "lead-f4b1f5e5a0",
@@ -87,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-21T20:03:43.313231Z"
+  "foundAt": "2026-12-22T02:23:23.358310Z"
  },
  {
   "id": "lead-brand-priceoye-a96113f4d8",
@@ -116,66 +161,6 @@
   "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
   "url": "https://priceoye.pk/sale",
   "discountPercent": 64,
-  "riskyHost": false,
-  "foundAt": "2026-12-21T13:45:37.250376Z"
- },
- {
-  "id": "lead-6bfc8bd18f",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-flat-sale",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF o",
-  "brandId": null,
-  "category": "clothes",
-  "title": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! ",
-  "detail": "Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! Don't wait. Don't miss out. Shop NOW before it's gone! Shop Online https://unze.com.pk/ Stores https:https://unze.com.pk/pages/stores Call us @ 042 111118693 Text/W",
-  "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-21T13:45:37.250376Z"
- },
- {
-  "id": "lead-06259c43ea",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-flat-sale",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Kayseria",
-  "brandId": "brand-kayseria",
-  "category": "clothes",
-  "title": "Kayseria: Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now",
-  "detail": "Winter Sale'26 - Flat 30% & 20% Off! Shop 2Pc & 3Pc Unstitched & Pret Suits Now. SEFAM.COM PKR6,392 Shop Now (ad started 03 Dec 2026)",
-  "url": "https://www.facebook.com/ads/library/?id=1850021082979323",
-  "discountPercent": 20,
-  "riskyHost": false,
-  "foundAt": "2026-12-21T13:45:37.250376Z"
- },
- {
-  "id": "lead-73b577f5e3",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-flat-sale",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Herbiotics Health Care: 🎉 **YEAR-END SALE – FLAT 21% OFF!** ",
-  "brandId": null,
-  "category": "health",
-  "title": "Herbiotics Health Care: 🎉 **YEAR-END SALE – FLAT 21% OFF!** Better nights, better relaxation, better wellness! 😴 Make Magnesium Glycinate part of your daily wel",
-  "detail": "🎉 **YEAR-END SALE – FLAT 21% OFF!** Better nights, better relaxation, better wellness! 😴 Make Magnesium Glycinate part of your daily wellness routine. It supports muscle function, relaxation, and healthy nervous system function. As winter settles in, give your body a little extra care with your favo",
-  "url": "https://www.facebook.com/ads/library/?id=1889362582058862",
-  "discountPercent": 21,
-  "riskyHost": false,
-  "foundAt": "2026-12-21T13:45:37.250376Z"
- },
- {
-  "id": "lead-e5d4c1ada2",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-flat-sale",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Rollover Kids Company: 𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winte",
-  "brandId": null,
-  "category": "promo",
-  "title": "Rollover Kids Company: 𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winter styles for your little ones, for less. Shop their favourite hoodies, sweatshirts, jackets, coats &",
-  "detail": "𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winter styles for your little ones, for less. Shop their favourite hoodies, sweatshirts, jackets, coats & co-ords at FLAT 50% OFF. (ad started 15 Dec 2026)",
-  "url": "https://www.facebook.com/ads/library/?id=1484584659716692",
-  "discountPercent": 50,
   "riskyHost": false,
   "foundAt": "2026-12-21T13:45:37.250376Z"
  },
