@@ -3,665 +3,665 @@
   "rss-gnews-pk-brands": {
    "name": "Google News RSS — Pakistan Brand Sales",
    "type": "news_rss",
-   "ok": true,
+   "ok": false,
    "lastOk": "2026-12-24T11:01:25.209614Z",
    "method": "rss",
    "items": 0,
-   "consecutiveFails": 0,
-   "lastError": "",
+   "consecutiveFails": 1,
+   "lastError": "HTTP 503",
    "quarantinedUntil": null,
    "note": "0 entries read",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "rss-gnews-karachi": {
    "name": "Google News RSS — Karachi Deals & Buffets",
    "type": "news_rss",
-   "ok": true,
+   "ok": false,
    "lastOk": "2026-12-24T11:01:25.209614Z",
    "method": "rss",
    "items": 0,
-   "consecutiveFails": 0,
-   "lastError": "",
+   "consecutiveFails": 1,
+   "lastError": "HTTP 503",
    "quarantinedUntil": null,
    "note": "0 entries read",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "rss-gnews-lahore": {
    "name": "Google News RSS — Lahore Mall & Food Deals",
    "type": "news_rss",
-   "ok": true,
+   "ok": false,
    "lastOk": "2026-12-24T11:01:25.209614Z",
    "method": "rss",
    "items": 0,
-   "consecutiveFails": 0,
-   "lastError": "",
+   "consecutiveFails": 1,
+   "lastError": "HTTP 503",
    "quarantinedUntil": null,
    "note": "7 entries read",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "rss-gnews-islamabad": {
    "name": "Google News RSS — Islamabad & Rawalpindi",
    "type": "news_rss",
-   "ok": true,
+   "ok": false,
    "lastOk": "2026-12-24T11:01:25.209614Z",
    "method": "rss",
    "items": 0,
-   "consecutiveFails": 0,
-   "lastError": "",
+   "consecutiveFails": 1,
+   "lastError": "HTTP 503",
    "quarantinedUntil": null,
    "note": "1 entries read",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "rss-gnews-multan-lodhran": {
    "name": "Google News RSS — Multan, Lodhran & Bahawalpur",
    "type": "news_rss",
-   "ok": true,
+   "ok": false,
    "lastOk": "2026-12-24T11:01:25.209614Z",
    "method": "rss",
    "items": 0,
-   "consecutiveFails": 0,
-   "lastError": "",
+   "consecutiveFails": 1,
+   "lastError": "HTTP 503",
    "quarantinedUntil": null,
    "note": "0 entries read",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "rss-gnews-faisalabad": {
    "name": "Google News RSS — Faisalabad Sales",
    "type": "news_rss",
-   "ok": true,
+   "ok": false,
    "lastOk": "2026-12-24T11:01:25.209614Z",
    "method": "rss",
    "items": 0,
-   "consecutiveFails": 0,
-   "lastError": "",
+   "consecutiveFails": 1,
+   "lastError": "HTTP 503",
    "quarantinedUntil": null,
    "note": "0 entries read",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "rss-gnews-peshawar": {
    "name": "Google News RSS — Peshawar Deals",
    "type": "news_rss",
-   "ok": true,
+   "ok": false,
    "lastOk": "2026-12-24T11:01:25.209614Z",
    "method": "rss",
    "items": 0,
-   "consecutiveFails": 0,
-   "lastError": "",
+   "consecutiveFails": 1,
+   "lastError": "HTTP 429",
    "quarantinedUntil": null,
    "note": "0 entries read",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-bonanza": {
    "name": "Bonanza Satrangi",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-outfitters": {
    "name": "Outfitters",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
-   "items": 640,
+   "items": 639,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
-   "note": "640 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "note": "639 sale items",
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-ethnic": {
    "name": "Ethnic by Outfitters",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-nishat": {
    "name": "Nishat Linen",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 636,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "636 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-zellbury": {
    "name": "Zellbury",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-mariab": {
    "name": "Maria.B",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 534,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "534 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-saya": {
    "name": "Saya",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 430,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "430 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-generation": {
    "name": "Generation",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 728,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "728 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-breakout": {
    "name": "Breakout",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-charcoal": {
    "name": "Charcoal",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 627,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "627 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-diners": {
    "name": "Diners",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 682,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "682 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-engine": {
    "name": "Engine",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 749,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "749 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-kayseria": {
    "name": "Kayseria",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-baroque": {
    "name": "Baroque",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 172,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "172 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-asimjofa": {
    "name": "Asim Jofa",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
-   "items": 461,
+   "items": 462,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
-   "note": "461 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "note": "462 sale items",
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-crossstitch": {
    "name": "Cross Stitch",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 322,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "322 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-edenrobe": {
    "name": "Edenrobe",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-cougar": {
    "name": "Cougar",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-monark": {
    "name": "Monark",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 47,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "47 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-furor": {
    "name": "Furor Jeans",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-bata": {
    "name": "Bata Pakistan",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 749,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "749 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-servis": {
    "name": "Servis Shoes",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-stylo": {
    "name": "Stylo",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-borjan": {
    "name": "Borjan",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-ndure": {
    "name": "Ndure",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-ecs": {
    "name": "ECS Shoes",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-unze": {
    "name": "Unze London PK",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 748,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "748 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-insignia": {
    "name": "Insignia Shoes",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 750,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "750 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-imtiaz": {
    "name": "Imtiaz Super Market",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "html_text",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-naheed": {
    "name": "Naheed Supermarket",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "html_text",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-chaseup": {
    "name": "Chase Up",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "html_text",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-alfatah": {
    "name": "Al-Fatah",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 26,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "26 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-springs": {
    "name": "Springs Store",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "html_text",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-habitt": {
    "name": "Habitt Home",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 628,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "628 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-chenone": {
    "name": "ChenOne",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 263,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "263 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-interwood": {
    "name": "Interwood",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 440,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "440 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-priceoye": {
    "name": "PriceOye",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "html_text",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-shophive": {
    "name": "Shophive",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "html_text",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-telemart": {
    "name": "Telemart",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 693,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "693 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-dvago": {
    "name": "Dvago Pharmacy",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "html_text",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-chughtai": {
    "name": "Chughtai Lab",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "html_text",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-saeedghani": {
    "name": "Saeed Ghani",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 71,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "71 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-co-natural": {
    "name": "Conatural",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "shopify_json",
    "items": 19,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "19 sale items",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "brand-wb-hemani": {
    "name": "WB by Hemani",
    "type": "brand_site",
    "ok": true,
-   "lastOk": "2026-12-24T11:01:25.209614Z",
+   "lastOk": "2026-12-24T11:31:41.296046Z",
    "method": "html_text",
    "items": 0,
    "consecutiveFails": 0,
    "lastError": "",
    "quarantinedUntil": null,
    "note": "no sale items right now",
-   "lastCheck": "2026-12-24T11:01:25.209614Z"
+   "lastCheck": "2026-12-24T11:31:41.296046Z"
   },
   "meta-pk-flat-sale": {
    "name": "Meta Ad Library — PK Flat Sale",
@@ -779,9 +779,23 @@
   "brand-saeedghani": "2026-12-20T02:58:01.540744Z",
   "brand-co-natural": "2026-12-20T02:58:01.540744Z"
  },
- "lastRunAt": "2026-12-24T11:01:25.209614Z",
+ "lastRunAt": "2026-12-24T11:31:41.296046Z",
  "lastHeavyRunAt": "2026-12-24T05:35:39.189562Z",
  "runs": [
+  {
+   "at": "2026-12-24T11:31:41.296046Z",
+   "heavy": false,
+   "deals": 32,
+   "brands": 44,
+   "fakeAlerts": 14,
+   "bankCards": 0,
+   "newLeads": 1,
+   "pending": 14,
+   "ok": 44,
+   "failed": 7,
+   "skipped": 0,
+   "seconds": 410
+  },
   {
    "at": "2026-12-24T11:01:25.209614Z",
    "heavy": false,
@@ -1607,20 +1621,6 @@
    "failed": 0,
    "skipped": 0,
    "seconds": 229
-  },
-  {
-   "at": "2026-12-23T06:15:37.922292Z",
-   "heavy": false,
-   "deals": 32,
-   "brands": 44,
-   "fakeAlerts": 17,
-   "bankCards": 0,
-   "newLeads": 1,
-   "pending": 14,
-   "ok": 51,
-   "failed": 0,
-   "skipped": 0,
-   "seconds": 265
   }
  ],
  "osmCursor": 0
