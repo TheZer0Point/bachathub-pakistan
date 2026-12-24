@@ -1,5 +1,20 @@
 [
  {
+  "id": "lead-brand-priceoye-33ac4d22b3",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 72% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 72,
+  "riskyHost": false,
+  "foundAt": "2026-12-24T07:06:38.603228Z"
+ },
+ {
   "id": "lead-6bfc8bd18f",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -163,21 +178,6 @@
   "discountPercent": 50,
   "riskyHost": false,
   "foundAt": "2026-12-24T05:35:39.189562Z"
- },
- {
-  "id": "lead-brand-priceoye-17942b4303",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 69% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 69,
-  "riskyHost": false,
-  "foundAt": "2026-12-23T06:45:37.508410Z"
  },
  {
   "id": "lead-brand-priceoye-390318c39a",
