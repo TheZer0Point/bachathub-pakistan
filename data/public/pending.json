@@ -1,5 +1,20 @@
 [
  {
+  "id": "lead-brand-priceoye-33ac4d22b3",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 72% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 72,
+  "riskyHost": false,
+  "foundAt": "2026-12-25T07:03:42.346280Z"
+ },
+ {
   "id": "lead-6bfc8bd18f",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -12,22 +27,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
- },
- {
-  "id": "lead-0c8ba1174e",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-flat-sale",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Servis Shoes",
-  "brandId": "brand-servis",
-  "category": "shoes",
-  "title": "Servis Shoes: 🇵🇰 QUAID DAY SALE 🇵🇰 👞 Men’s Shoes – Flat 30% OFF! 🛒 Entire Collection | Online Only SERVIS.PK Now: PKR2,624 Was: PKR3,499 Shop Now",
-  "detail": "🇵🇰 QUAID DAY SALE 🇵🇰 👞 Men’s Shoes – Flat 30% OFF! 🛒 Entire Collection | Online Only SERVIS.PK Now: PKR2,624 Was: PKR3,499 Shop Now (ad started 17 Dec 2026)",
-  "url": "https://www.facebook.com/ads/library/?id=1842724126938336",
-  "discountPercent": 30,
-  "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-e5d4c1ada2",
@@ -42,7 +42,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1484584659716692",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
+ },
+ {
+  "id": "lead-0c8ba1174e",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-flat-sale",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Servis Shoes",
+  "brandId": "brand-servis",
+  "category": "shoes",
+  "title": "Servis Shoes: 🇵🇰 QUAID DAY SALE 🇵🇰 👞 Men’s Shoes – Flat 30% OFF! 🛒 Entire Collection | Online Only SERVIS.PK Now: PKR2,624 Was: PKR3,499 Shop Now",
+  "detail": "🇵🇰 QUAID DAY SALE 🇵🇰 👞 Men’s Shoes – Flat 30% OFF! 🛒 Entire Collection | Online Only SERVIS.PK Now: PKR2,624 Was: PKR3,499 Shop Now (ad started 17 Dec 2026)",
+  "url": "https://www.facebook.com/ads/library/?id=1842724126938336",
+  "discountPercent": 30,
+  "riskyHost": false,
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-2ab35dda93",
@@ -57,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1572384677997699",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-de4fdf85eb",
@@ -72,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1886722382456694",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-d02d3c5d61",
@@ -87,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1221773646844726",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -102,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-7cf4c598f6",
@@ -117,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1159699786454030",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-521a48ed7f",
@@ -132,7 +147,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2241285916599642",
   "discountPercent": 12,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-21db7ae7ad",
@@ -147,7 +162,7 @@
   "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-f4b1f5e5a0",
@@ -162,7 +177,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-bfd7dc3458",
@@ -177,37 +192,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1481227193499503",
   "discountPercent": 10,
   "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
- },
- {
-  "id": "lead-42821fc989",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-banks",
-  "sourceName": "Meta Ad Library",
-  "brandName": "United King: Big Savings Are Here! 🎉 Enjoy a FLAT 50% OFF at",
-  "brandId": null,
-  "category": "promo",
-  "title": "United King: Big Savings Are Here! 🎉 Enjoy a FLAT 50% OFF at United King when you shop using your Al Baraka PayPak Debit Card! More savings, more treats,",
-  "detail": "Big Savings Are Here! 🎉 Enjoy a FLAT 50% OFF at United King when you shop using your Al Baraka PayPak Debit Card! More savings, more treats, and more reasons to celebrate! Terms & Conditions Apply: Discount Cap of Rs.1500 Offer Valid: 12th – 31st December 2026 Discount valid on following bins: 22064",
-  "url": "https://www.facebook.com/ads/library/?id=3224840081180518",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-25T00:46:02.463692Z"
- },
- {
-  "id": "lead-brand-priceoye-02e73171b5",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 70% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 70,
-  "riskyHost": false,
-  "foundAt": "2026-12-24T18:58:41.942676Z"
+  "foundAt": "2026-12-25T07:03:42.346280Z"
  },
  {
   "id": "lead-brand-priceoye-390318c39a",
