@@ -1,35 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-17942b4303",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 69% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 69,
-  "riskyHost": false,
-  "foundAt": "2026-12-26T07:09:14.341430Z"
- },
- {
-  "id": "lead-6bfc8bd18f",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-flat-sale",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF o",
-  "brandId": null,
-  "category": "clothes",
-  "title": "Unze London (Pakistan): Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! ",
-  "detail": "Blessed Friday Sale – Flat 50% OFF on Everything Including huge collection of New Arrivals pf Men, Women, Kids Shoes, Bags and Apparel! Don't wait. Don't miss out. Shop NOW before it's gone! Shop Online https://unze.com.pk/ Stores https:https://unze.com.pk/pages/stores Call us @ 042 111118693 Text/W",
-  "url": "https://www.facebook.com/ads/library/?id=1706067587805418",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-26T01:50:58.155307Z"
- },
- {
   "id": "lead-e5d4c1ada2",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -42,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1484584659716692",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-26T01:50:58.155307Z"
+  "foundAt": "2026-12-26T08:08:26.577264Z"
  },
  {
   "id": "lead-0c8ba1174e",
@@ -57,7 +27,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1842724126938336",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-26T01:50:58.155307Z"
+  "foundAt": "2026-12-26T08:08:26.577264Z"
  },
  {
   "id": "lead-2ab35dda93",
@@ -72,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1572384677997699",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-26T01:50:58.155307Z"
+  "foundAt": "2026-12-26T08:08:26.577264Z"
  },
  {
   "id": "lead-de4fdf85eb",
@@ -87,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1886722382456694",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-26T01:50:58.155307Z"
+  "foundAt": "2026-12-26T08:08:26.577264Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -102,22 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-26T01:50:58.155307Z"
- },
- {
-  "id": "lead-521a48ed7f",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-shoes",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Shaal: Buy ANY 5 Pashmina Winter Hijabs & Get 1 COMPLETELY F",
-  "brandId": null,
-  "category": "promo",
-  "title": "Shaal: Buy ANY 5 Pashmina Winter Hijabs & Get 1 COMPLETELY FREE! 🎁❄️ Stay cozy all winter without sacrificing your effortless drape. SHAAL’s Pashmi",
-  "detail": "Buy ANY 5 Pashmina Winter Hijabs & Get 1 COMPLETELY FREE! 🎁❄️ Stay cozy all winter without sacrificing your effortless drape. SHAAL’s Pashmina Winter Hijabs (Regal Paisley & Imperial Floral collections) are soft, warm, and on Winter Clearance right now: ✅ Buy 5, Get 1 FREE across all Pashmina Winter",
-  "url": "https://www.facebook.com/ads/library/?id=2241285916599642",
-  "discountPercent": 12,
-  "riskyHost": false,
-  "foundAt": "2026-12-26T01:50:58.155307Z"
+  "foundAt": "2026-12-26T08:08:26.577264Z"
  },
  {
   "id": "lead-21db7ae7ad",
@@ -132,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-26T01:50:58.155307Z"
+  "foundAt": "2026-12-26T08:08:26.577264Z"
  },
  {
   "id": "lead-f4b1f5e5a0",
@@ -147,7 +102,37 @@
   "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-26T01:50:58.155307Z"
+  "foundAt": "2026-12-26T08:08:26.577264Z"
+ },
+ {
+  "id": "lead-bfd7dc3458",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Imagine Apple Premium Partner: 🎄 Celebrate Christmas with In",
+  "brandId": null,
+  "category": "mobiles",
+  "title": "Imagine Apple Premium Partner: 🎄 Celebrate Christmas with Incredible Deals at Imagine! 🎁 Make this festive season extra special with the iPhone starting at an e",
+  "detail": "🎄 Celebrate Christmas with Incredible Deals at Imagine! 🎁 Make this festive season extra special with the iPhone starting at an effective price of just ₹56,400! 🎄 Available on 24 Months No Cost EMI starting ₹3,724* per month 🎄 Get Imagine Instant Discount of ₹4,500 + Speaker worth up to ₹14,999* 🎄 U",
+  "url": "https://www.facebook.com/ads/library/?id=1481227193499503",
+  "discountPercent": 10,
+  "riskyHost": false,
+  "foundAt": "2026-12-26T08:08:26.577264Z"
+ },
+ {
+  "id": "lead-brand-priceoye-17942b4303",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 69% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 69,
+  "riskyHost": false,
+  "foundAt": "2026-12-26T07:09:14.341430Z"
  },
  {
   "id": "lead-brand-priceoye-390318c39a",
