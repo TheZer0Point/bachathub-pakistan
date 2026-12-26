@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-e5d4c1ada2",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-flat-sale",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Rollover Kids Company: 𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winte",
-  "brandId": null,
-  "category": "promo",
-  "title": "Rollover Kids Company: 𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winter styles for your little ones, for less. Shop their favourite hoodies, sweatshirts, jackets, coats &",
-  "detail": "𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winter styles for your little ones, for less. Shop their favourite hoodies, sweatshirts, jackets, coats & co-ords at FLAT 50% OFF. (ad started 15 Dec 2026)",
-  "url": "https://www.facebook.com/ads/library/?id=1484584659716692",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-26T08:08:26.577264Z"
- },
- {
   "id": "lead-0c8ba1174e",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1842724126938336",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-26T08:08:26.577264Z"
+  "foundAt": "2026-12-26T14:08:56.298611Z"
+ },
+ {
+  "id": "lead-e5d4c1ada2",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-flat-sale",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Rollover Kids Company: 𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winte",
+  "brandId": null,
+  "category": "promo",
+  "title": "Rollover Kids Company: 𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winter styles for your little ones, for less. Shop their favourite hoodies, sweatshirts, jackets, coats &",
+  "detail": "𝗪𝗜𝗡𝗧𝗘𝗥 𝗦𝗔𝗟𝗘 | 𝗙𝗟𝗔𝗧 𝟱𝟬% 𝗢𝗙𝗙 More winter styles for your little ones, for less. Shop their favourite hoodies, sweatshirts, jackets, coats & co-ords at FLAT 50% OFF. (ad started 15 Dec 2026)",
+  "url": "https://www.facebook.com/ads/library/?id=1484584659716692",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-26T14:08:56.298611Z"
  },
  {
   "id": "lead-2ab35dda93",
@@ -42,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1572384677997699",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-26T08:08:26.577264Z"
+  "foundAt": "2026-12-26T14:08:56.298611Z"
  },
  {
   "id": "lead-de4fdf85eb",
@@ -57,10 +57,10 @@
   "url": "https://www.facebook.com/ads/library/?id=1886722382456694",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-26T08:08:26.577264Z"
+  "foundAt": "2026-12-26T14:08:56.298611Z"
  },
  {
-  "id": "lead-dd1065a985",
+  "id": "lead-8756a52cc3",
   "kind": "deal_lead",
   "sourceId": "meta-pk-shoes",
   "sourceName": "Meta Ad Library",
@@ -69,10 +69,10 @@
   "category": "shoes",
   "title": "Zapatla: Discover effortless style and everyday comfort with Zapatla’s curated collection of women shoes in Pakistan. From sleek ladies flats and cus",
   "detail": "Discover effortless style and everyday comfort with Zapatla’s curated collection of women shoes in Pakistan. From sleek ladies flats and cushioned comfort footwear to elegant mules and block heels, every pair is crafted to elevate your wardrobe without stretching your budget. Enjoy 20% to 50% off ac",
-  "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
+  "url": "https://www.facebook.com/ads/library/?id=1184671344290650",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-26T08:08:26.577264Z"
+  "foundAt": "2026-12-26T14:08:56.298611Z"
  },
  {
   "id": "lead-21db7ae7ad",
@@ -87,22 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-26T08:08:26.577264Z"
- },
- {
-  "id": "lead-f4b1f5e5a0",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-banks",
-  "sourceName": "Meta Ad Library",
-  "brandName": "JS Bank: Why wait for the weekend to treat yourself? 🍽️ Enjo",
-  "brandId": null,
-  "category": "food",
-  "title": "JS Bank: Why wait for the weekend to treat yourself? 🍽️ Enjoy up to 50% off at selected dining spots with your JS Card. Check out more discounts here",
-  "detail": "Why wait for the weekend to treat yourself? 🍽️ Enjoy up to 50% off at selected dining spots with your JS Card. Check out more discounts here: www.jsbl.com/discount-n-promotions/ In case you are not satisfied with our response, you may also register your complaint at 'Sunwai' via: https://sunwai.sbp.",
-  "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-26T08:08:26.577264Z"
+  "foundAt": "2026-12-26T14:08:56.298611Z"
  },
  {
   "id": "lead-bfd7dc3458",
@@ -117,7 +102,37 @@
   "url": "https://www.facebook.com/ads/library/?id=1481227193499503",
   "discountPercent": 10,
   "riskyHost": false,
-  "foundAt": "2026-12-26T08:08:26.577264Z"
+  "foundAt": "2026-12-26T14:08:56.298611Z"
+ },
+ {
+  "id": "lead-f4b1f5e5a0",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "JS Bank: Why wait for the weekend to treat yourself? 🍽️ Enjo",
+  "brandId": null,
+  "category": "food",
+  "title": "JS Bank: Why wait for the weekend to treat yourself? 🍽️ Enjoy up to 50% off at selected dining spots with your JS Card. Check out more discounts here",
+  "detail": "Why wait for the weekend to treat yourself? 🍽️ Enjoy up to 50% off at selected dining spots with your JS Card. Check out more discounts here: www.jsbl.com/discount-n-promotions/ In case you are not satisfied with our response, you may also register your complaint at 'Sunwai' via: https://sunwai.sbp.",
+  "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-26T14:08:56.298611Z"
+ },
+ {
+  "id": "lead-42821fc989",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "United King: Big Savings Are Here! 🎉 Enjoy a FLAT 50% OFF at",
+  "brandId": null,
+  "category": "promo",
+  "title": "United King: Big Savings Are Here! 🎉 Enjoy a FLAT 50% OFF at United King when you shop using your Al Baraka PayPak Debit Card! More savings, more treats,",
+  "detail": "Big Savings Are Here! 🎉 Enjoy a FLAT 50% OFF at United King when you shop using your Al Baraka PayPak Debit Card! More savings, more treats, and more reasons to celebrate! Terms & Conditions Apply: Discount Cap of Rs.1500 Offer Valid: 12th – 31st December 2026 Discount valid on following bins: 22064",
+  "url": "https://www.facebook.com/ads/library/?id=3224840081180518",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-26T14:08:56.298611Z"
  },
  {
   "id": "lead-brand-priceoye-17942b4303",
