@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-d438a0240c",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 67% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 67,
-  "riskyHost": false,
-  "foundAt": "2026-12-27T07:16:13.457910Z"
- },
- {
   "id": "lead-0c8ba1174e",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1842724126938336",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-27T03:23:15.793694Z"
+  "foundAt": "2026-12-27T09:41:54.303204Z"
  },
  {
   "id": "lead-e5d4c1ada2",
@@ -42,7 +27,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1484584659716692",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-27T03:23:15.793694Z"
+  "foundAt": "2026-12-27T09:41:54.303204Z"
  },
  {
   "id": "lead-2ab35dda93",
@@ -57,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1572384677997699",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-27T03:23:15.793694Z"
+  "foundAt": "2026-12-27T09:41:54.303204Z"
  },
  {
   "id": "lead-de4fdf85eb",
@@ -72,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1886722382456694",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-27T03:23:15.793694Z"
+  "foundAt": "2026-12-27T09:41:54.303204Z"
  },
  {
   "id": "lead-8756a52cc3",
@@ -87,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1184671344290650",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-27T03:23:15.793694Z"
+  "foundAt": "2026-12-27T09:41:54.303204Z"
  },
  {
   "id": "lead-21db7ae7ad",
@@ -102,7 +87,22 @@
   "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-27T03:23:15.793694Z"
+  "foundAt": "2026-12-27T09:41:54.303204Z"
+ },
+ {
+  "id": "lead-bfd7dc3458",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Imagine Apple Premium Partner: 🎄 Celebrate Christmas with In",
+  "brandId": null,
+  "category": "mobiles",
+  "title": "Imagine Apple Premium Partner: 🎄 Celebrate Christmas with Incredible Deals at Imagine! 🎁 Make this festive season extra special with the iPhone starting at an e",
+  "detail": "🎄 Celebrate Christmas with Incredible Deals at Imagine! 🎁 Make this festive season extra special with the iPhone starting at an effective price of just ₹56,400! 🎄 Available on 24 Months No Cost EMI starting ₹3,724* per month 🎄 Get Imagine Instant Discount of ₹4,500 + Speaker worth up to ₹14,999* 🎄 U",
+  "url": "https://www.facebook.com/ads/library/?id=1481227193499503",
+  "discountPercent": 10,
+  "riskyHost": false,
+  "foundAt": "2026-12-27T09:41:54.303204Z"
  },
  {
   "id": "lead-f4b1f5e5a0",
@@ -117,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-27T03:23:15.793694Z"
+  "foundAt": "2026-12-27T09:41:54.303204Z"
  },
  {
   "id": "lead-42821fc989",
@@ -132,7 +132,22 @@
   "url": "https://www.facebook.com/ads/library/?id=3224840081180518",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-27T03:23:15.793694Z"
+  "foundAt": "2026-12-27T09:41:54.303204Z"
+ },
+ {
+  "id": "lead-brand-priceoye-d438a0240c",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 67% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 67,
+  "riskyHost": false,
+  "foundAt": "2026-12-27T07:16:13.457910Z"
  },
  {
   "id": "lead-brand-priceoye-390318c39a",
