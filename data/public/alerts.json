@@ -1,5 +1,15 @@
 [
  {
+  "id": "al-brand-shophive-failing-202612280203",
+  "sourceId": "brand-shophive",
+  "kind": "failing",
+  "severity": "high",
+  "title": "Scraper: Shophive failed 3 times in a row",
+  "description": "All fallback methods failed. Last error: woo HTTP 502; html/sale HTTP 502; html/collections/sale HTTP 502; html/sales HTTP 502; html/offers HTTP 502; html/ HTTP 502. Last good data is kept for 72h. Source paused for 6h, then retried automatically. URL: https://www.shophive.com/",
+  "createdAt": "2026-12-28T02:03:56.747524Z",
+  "status": "open"
+ },
+ {
   "id": "al-meta-pk-multan-failing-202612251936",
   "sourceId": "meta-pk-multan",
   "kind": "failing",
