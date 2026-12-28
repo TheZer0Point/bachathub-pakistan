@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-d438a0240c",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 67% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 67,
-  "riskyHost": false,
-  "foundAt": "2026-12-28T07:00:24.041040Z"
- },
- {
   "id": "lead-e5d4c1ada2",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1484584659716692",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-28T04:05:28.807057Z"
+  "foundAt": "2026-12-28T10:28:46.272955Z"
  },
  {
   "id": "lead-2ab35dda93",
@@ -42,7 +27,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1572384677997699",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-28T04:05:28.807057Z"
+  "foundAt": "2026-12-28T10:28:46.272955Z"
+ },
+ {
+  "id": "lead-df2b75e776",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-flat-sale",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Kayseria",
+  "brandId": "brand-kayseria",
+  "category": "clothes",
+  "title": "Kayseria: Winter Sale'26 | Flat 30% & 20% Off Selling Fast | 2Pc & 3Pc Suits | Unstitched SEFAM.COM PKR6,792 Shop Now See more System status Ad Librar",
+  "detail": "Winter Sale'26 | Flat 30% & 20% Off Selling Fast | 2Pc & 3Pc Suits | Unstitched SEFAM.COM PKR6,792 Shop Now See more System status Ad Library APIAbout ads and data usePrivacyTermsCookies English (US) (ad started 04 Dec 2026)",
+  "url": "https://www.facebook.com/ads/library/?id=2127755621185280",
+  "discountPercent": 20,
+  "riskyHost": false,
+  "foundAt": "2026-12-28T10:28:46.272955Z"
  },
  {
   "id": "lead-de4fdf85eb",
@@ -57,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1886722382456694",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-28T04:05:28.807057Z"
+  "foundAt": "2026-12-28T10:28:46.272955Z"
  },
  {
   "id": "lead-8756a52cc3",
@@ -72,7 +72,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1184671344290650",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-28T04:05:28.807057Z"
+  "foundAt": "2026-12-28T10:28:46.272955Z"
+ },
+ {
+  "id": "lead-521a48ed7f",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-shoes",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Shaal: Buy ANY 5 Pashmina Winter Hijabs & Get 1 COMPLETELY F",
+  "brandId": null,
+  "category": "promo",
+  "title": "Shaal: Buy ANY 5 Pashmina Winter Hijabs & Get 1 COMPLETELY FREE! 🎁❄️ Stay cozy all winter without sacrificing your effortless drape. SHAAL’s Pashmi",
+  "detail": "Buy ANY 5 Pashmina Winter Hijabs & Get 1 COMPLETELY FREE! 🎁❄️ Stay cozy all winter without sacrificing your effortless drape. SHAAL’s Pashmina Winter Hijabs (Regal Paisley & Imperial Floral collections) are soft, warm, and on Winter Clearance right now: ✅ Buy 5, Get 1 FREE across all Pashmina Winter",
+  "url": "https://www.facebook.com/ads/library/?id=2241285916599642",
+  "discountPercent": 12,
+  "riskyHost": false,
+  "foundAt": "2026-12-28T10:28:46.272955Z"
  },
  {
   "id": "lead-21db7ae7ad",
@@ -87,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-28T04:05:28.807057Z"
+  "foundAt": "2026-12-28T10:28:46.272955Z"
  },
  {
   "id": "lead-bfd7dc3458",
@@ -102,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1481227193499503",
   "discountPercent": 10,
   "riskyHost": false,
-  "foundAt": "2026-12-28T04:05:28.807057Z"
+  "foundAt": "2026-12-28T10:28:46.272955Z"
  },
  {
   "id": "lead-f4b1f5e5a0",
@@ -117,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-28T04:05:28.807057Z"
+  "foundAt": "2026-12-28T10:28:46.272955Z"
  },
  {
   "id": "lead-42821fc989",
@@ -132,7 +147,22 @@
   "url": "https://www.facebook.com/ads/library/?id=3224840081180518",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-28T04:05:28.807057Z"
+  "foundAt": "2026-12-28T10:28:46.272955Z"
+ },
+ {
+  "id": "lead-brand-priceoye-d438a0240c",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 67% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 67,
+  "riskyHost": false,
+  "foundAt": "2026-12-28T07:00:24.041040Z"
  },
  {
   "id": "lead-brand-priceoye-390318c39a",
