@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-9f4dd524d9",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 60% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 60,
-  "riskyHost": false,
-  "foundAt": "2026-12-29T07:01:27.866959Z"
- },
- {
   "id": "lead-e5d4c1ada2",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1484584659716692",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-29T05:03:30.345644Z"
+  "foundAt": "2026-12-29T11:20:17.916945Z"
  },
  {
   "id": "lead-2ab35dda93",
@@ -42,22 +27,22 @@
   "url": "https://www.facebook.com/ads/library/?id=1572384677997699",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-29T05:03:30.345644Z"
+  "foundAt": "2026-12-29T11:20:17.916945Z"
  },
  {
-  "id": "lead-df2b75e776",
+  "id": "lead-a371e58d0e",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
   "sourceName": "Meta Ad Library",
-  "brandName": "Kayseria",
-  "brandId": "brand-kayseria",
+  "brandName": "Breakout",
+  "brandId": "brand-breakout",
   "category": "clothes",
-  "title": "Kayseria: Winter Sale'26 | Flat 30% & 20% Off Selling Fast | 2Pc & 3Pc Suits | Unstitched SEFAM.COM PKR5,592 Shop Now See more System status Ad Librar",
-  "detail": "Winter Sale'26 | Flat 30% & 20% Off Selling Fast | 2Pc & 3Pc Suits | Unstitched SEFAM.COM PKR5,592 Shop Now See more System status Ad Library APIAbout ads and data usePrivacyTermsCookies English (US) (ad started 04 Dec 2026)",
-  "url": "https://www.facebook.com/ads/library/?id=2127755621185280",
-  "discountPercent": 20,
+  "title": "Breakout: The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Pull through dangle earrings PK",
+  "detail": "The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Pull through dangle earrings PKR999 Shop Now (ad started 22 Dec 2026)",
+  "url": "https://www.facebook.com/ads/library/?id=2377507796376570",
+  "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-29T05:03:30.345644Z"
+  "foundAt": "2026-12-29T11:20:17.916945Z"
  },
  {
   "id": "lead-de4fdf85eb",
@@ -72,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1886722382456694",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-29T05:03:30.345644Z"
+  "foundAt": "2026-12-29T11:20:17.916945Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -87,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-29T05:03:30.345644Z"
+  "foundAt": "2026-12-29T11:20:17.916945Z"
  },
  {
   "id": "lead-521a48ed7f",
@@ -102,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2241285916599642",
   "discountPercent": 12,
   "riskyHost": false,
-  "foundAt": "2026-12-29T05:03:30.345644Z"
+  "foundAt": "2026-12-29T11:20:17.916945Z"
  },
  {
   "id": "lead-21db7ae7ad",
@@ -117,7 +102,22 @@
   "url": "https://www.facebook.com/ads/library/?id=3533063536853615",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-29T05:03:30.345644Z"
+  "foundAt": "2026-12-29T11:20:17.916945Z"
+ },
+ {
+  "id": "lead-bfd7dc3458",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Imagine Apple Premium Partner: 🎄 Celebrate Christmas with In",
+  "brandId": null,
+  "category": "mobiles",
+  "title": "Imagine Apple Premium Partner: 🎄 Celebrate Christmas with Incredible Deals at Imagine! 🎁 Make this festive season extra special with the iPhone starting at an e",
+  "detail": "🎄 Celebrate Christmas with Incredible Deals at Imagine! 🎁 Make this festive season extra special with the iPhone starting at an effective price of just ₹56,400! 🎄 Available on 24 Months No Cost EMI starting ₹3,724* per month 🎄 Get Imagine Instant Discount of ₹4,500 + Speaker worth up to ₹14,999* 🎄 U",
+  "url": "https://www.facebook.com/ads/library/?id=1481227193499503",
+  "discountPercent": 10,
+  "riskyHost": false,
+  "foundAt": "2026-12-29T11:20:17.916945Z"
  },
  {
   "id": "lead-f4b1f5e5a0",
@@ -132,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-29T05:03:30.345644Z"
+  "foundAt": "2026-12-29T11:20:17.916945Z"
  },
  {
   "id": "lead-42821fc989",
@@ -147,7 +147,22 @@
   "url": "https://www.facebook.com/ads/library/?id=3224840081180518",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-29T05:03:30.345644Z"
+  "foundAt": "2026-12-29T11:20:17.916945Z"
+ },
+ {
+  "id": "lead-brand-priceoye-9f4dd524d9",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 60% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 60,
+  "riskyHost": false,
+  "foundAt": "2026-12-29T07:01:27.866959Z"
  },
  {
   "id": "lead-brand-priceoye-390318c39a",
