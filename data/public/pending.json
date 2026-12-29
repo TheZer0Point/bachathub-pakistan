@@ -178,20 +178,5 @@
   "discountPercent": 64,
   "riskyHost": false,
   "foundAt": "2026-12-21T13:45:37.250376Z"
- },
- {
-  "id": "lead-brand-naheed-57faf026fc",
-  "kind": "deal_lead",
-  "sourceId": "brand-naheed",
-  "sourceName": "Naheed Supermarket",
-  "brandName": "Naheed Supermarket",
-  "brandId": "brand-naheed",
-  "category": "grocery",
-  "title": "Naheed Supermarket website mentions up to 41% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://www.naheed.pk",
-  "discountPercent": 41,
-  "riskyHost": false,
-  "foundAt": "2026-12-15T12:12:09.555412Z"
  }
 ]
