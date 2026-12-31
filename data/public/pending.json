@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-33ac4d22b3",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 72% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 72,
-  "riskyHost": false,
-  "foundAt": "2026-12-31T19:15:42.371617Z"
- },
- {
   "id": "lead-2ab35dda93",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1572384677997699",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-31T13:30:20.157353Z"
+  "foundAt": "2026-12-31T19:48:49.542446Z"
  },
  {
   "id": "lead-a371e58d0e",
@@ -37,27 +22,12 @@
   "brandName": "Breakout",
   "brandId": "brand-breakout",
   "category": "clothes",
-  "title": "Breakout: The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Metal earrings PKR899 Shop Now",
-  "detail": "The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Metal earrings PKR899 Shop Now (ad started 22 Dec 2026)",
+  "title": "Breakout: The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Necklace PKR1,249 Shop Now",
+  "detail": "The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Necklace PKR1,249 Shop Now (ad started 22 Dec 2026)",
   "url": "https://www.facebook.com/ads/library/?id=2377507796376570",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-31T13:30:20.157353Z"
- },
- {
-  "id": "lead-df2b75e776",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-flat-sale",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Kayseria",
-  "brandId": "brand-kayseria",
-  "category": "clothes",
-  "title": "Kayseria: Winter Sale'26 | Flat 30% & 20% Off Selling Fast | 2Pc & 3Pc Suits | Unstitched SEFAM.COM PKR4,543 Shop Now",
-  "detail": "Winter Sale'26 | Flat 30% & 20% Off Selling Fast | 2Pc & 3Pc Suits | Unstitched SEFAM.COM PKR4,543 Shop Now (ad started 04 Dec 2026)",
-  "url": "https://www.facebook.com/ads/library/?id=2127755621185280",
-  "discountPercent": 20,
-  "riskyHost": false,
-  "foundAt": "2026-12-31T13:30:20.157353Z"
+  "foundAt": "2026-12-31T19:48:49.542446Z"
  },
  {
   "id": "lead-de4fdf85eb",
@@ -72,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1886722382456694",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-31T13:30:20.157353Z"
+  "foundAt": "2026-12-31T19:48:49.542446Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -87,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-31T13:30:20.157353Z"
+  "foundAt": "2026-12-31T19:48:49.542446Z"
  },
  {
   "id": "lead-521a48ed7f",
@@ -102,52 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2241285916599642",
   "discountPercent": 12,
   "riskyHost": false,
-  "foundAt": "2026-12-31T13:30:20.157353Z"
- },
- {
-  "id": "lead-bfd7dc3458",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-banks",
-  "sourceName": "Meta Ad Library",
-  "brandName": "Imagine Apple Premium Partner: 🎄 Celebrate Christmas with In",
-  "brandId": null,
-  "category": "mobiles",
-  "title": "Imagine Apple Premium Partner: 🎄 Celebrate Christmas with Incredible Deals at Imagine! 🎁 Make this festive season extra special with the iPhone starting at an e",
-  "detail": "🎄 Celebrate Christmas with Incredible Deals at Imagine! 🎁 Make this festive season extra special with the iPhone starting at an effective price of just ₹56,400! 🎄 Available on 24 Months No Cost EMI starting ₹3,724* per month 🎄 Get Imagine Instant Discount of ₹4,500 + Speaker worth up to ₹14,999* 🎄 U",
-  "url": "https://www.facebook.com/ads/library/?id=1481227193499503",
-  "discountPercent": 10,
-  "riskyHost": false,
-  "foundAt": "2026-12-31T13:30:20.157353Z"
- },
- {
-  "id": "lead-42821fc989",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-banks",
-  "sourceName": "Meta Ad Library",
-  "brandName": "United King: Big Savings Are Here! 🎉 Enjoy a FLAT 50% OFF at",
-  "brandId": null,
-  "category": "promo",
-  "title": "United King: Big Savings Are Here! 🎉 Enjoy a FLAT 50% OFF at United King when you shop using your Al Baraka PayPak Debit Card! More savings, more treats,",
-  "detail": "Big Savings Are Here! 🎉 Enjoy a FLAT 50% OFF at United King when you shop using your Al Baraka PayPak Debit Card! More savings, more treats, and more reasons to celebrate! Terms & Conditions Apply: Discount Cap of Rs.1500 Offer Valid: 12th – 31st December 2026 Discount valid on following bins: 22064",
-  "url": "https://www.facebook.com/ads/library/?id=3224840081180518",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-31T13:30:20.157353Z"
- },
- {
-  "id": "lead-f4b1f5e5a0",
-  "kind": "deal_lead",
-  "sourceId": "meta-pk-banks",
-  "sourceName": "Meta Ad Library",
-  "brandName": "JS Bank: Why wait for the weekend to treat yourself? 🍽️ Enjo",
-  "brandId": null,
-  "category": "food",
-  "title": "JS Bank: Why wait for the weekend to treat yourself? 🍽️ Enjoy up to 50% off at selected dining spots with your JS Card. Check out more discounts here",
-  "detail": "Why wait for the weekend to treat yourself? 🍽️ Enjoy up to 50% off at selected dining spots with your JS Card. Check out more discounts here: www.jsbl.com/discount-n-promotions/ In case you are not satisfied with our response, you may also register your complaint at 'Sunwai' via: https://sunwai.sbp.",
-  "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
-  "discountPercent": 50,
-  "riskyHost": false,
-  "foundAt": "2026-12-31T13:30:20.157353Z"
+  "foundAt": "2026-12-31T19:48:49.542446Z"
  },
  {
   "id": "lead-164af8c3da",
@@ -162,7 +87,97 @@
   "url": "https://www.facebook.com/ads/library/?id=1895692204775458",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-31T13:30:20.157353Z"
+  "foundAt": "2026-12-31T19:48:49.542446Z"
+ },
+ {
+  "id": "lead-9569ec7a63",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "OD: Crispy, saucy, loaded 🥐🔥 Enjoy 50% off our entire menu w",
+  "brandId": null,
+  "category": "food",
+  "title": "OD: Crispy, saucy, loaded 🥐🔥 Enjoy 50% off our entire menu when you pay with select Bank AL Habib cards. Lunch plans, sorted! T&Cs apply. ODPAKI",
+  "detail": "Crispy, saucy, loaded 🥐🔥 Enjoy 50% off our entire menu when you pay with select Bank AL Habib cards. Lunch plans, sorted! T&Cs apply. ODPAKISTAN.COM 50% Off Our Entire Menu 🎉 Experience the best of baked goods and freshly brewed coffee at OD Pakistan Bakeshop & Cafe. Visit us for a delightful treat ",
+  "url": "https://www.facebook.com/ads/library/?id=1038872355313371",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-31T19:48:49.542446Z"
+ },
+ {
+  "id": "lead-0b091a408d",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "TGS",
+  "brandId": null,
+  "category": "promo",
+  "title": "TGS - The Good Sub: Good subs. Better deals. And absolutely no reason to split the bill 👏🏽 Enjoy up to 50% OFF at The Good Sub with selected bank cards. Swipe i",
+  "detail": "Good subs. Better deals. And absolutely no reason to split the bill 👏🏽 Enjoy up to 50% OFF at The Good Sub with selected bank cards. Swipe it away! ONLY APPLICABLE ON TAKEAWAY AND DINE IN ORDERS ONLY ‼️ MAPS.APP.GOO.GL TGS - The Good Sub · Main Shahbaz Commercial Shop No 1 & 2 Plot 13-C, Shahbaz Com",
+  "url": "https://www.facebook.com/ads/library/?id=1643878050875184",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-31T19:48:49.542446Z"
+ },
+ {
+  "id": "lead-53de753025",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Ajwa Garden Multan: Enjoy UP TO 50% OFF with selected bank c",
+  "brandId": null,
+  "category": "food",
+  "title": "Ajwa Garden Multan: Enjoy UP TO 50% OFF with selected bank cards at Ajwa Garden Multan. Gather your loved ones, enjoy delicious food, and save more on every vis",
+  "detail": "Enjoy UP TO 50% OFF with selected bank cards at Ajwa Garden Multan. Gather your loved ones, enjoy delicious food, and save more on every visit! 📍 Qadirpur Ran Bypass, Khanewal Road, Multan 📞 0306-0172222 | 0306-0182222 T&Cs apply. Discounts are subject to eligible cards and respective bank condition",
+  "url": "https://www.facebook.com/ads/library/?id=1486725616312972",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-31T19:48:49.542446Z"
+ },
+ {
+  "id": "lead-04b3d4bb4e",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Nisa Sultan: A royal feast deserves an equally rewarding pri",
+  "brandId": null,
+  "category": "food",
+  "title": "Nisa Sultan: A royal feast deserves an equally rewarding privilege. ✨ Gather your favorite company and indulge in the authentic flavors of Turkish & Medi",
+  "detail": "A royal feast deserves an equally rewarding privilege. ✨ Gather your favorite company and indulge in the authentic flavors of Turkish & Mediterranean cuisine at Nisa Sultan, now with up to 50% OFF on select debit and credit cards. Swipe through to find your bank and check your card’s exclusive disco",
+  "url": "https://www.facebook.com/ads/library/?id=1515269997181893",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-31T19:48:49.542446Z"
+ },
+ {
+  "id": "lead-e20beec099",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-banks",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Froth",
+  "brandId": null,
+  "category": "promo",
+  "title": "Froth - The Coffee Bar: Bank Al Habib cardholders, don’t walk. RUN. 🏃‍♂️💨 Your next Froth fix comes with 50% OFF. Yes, HALF PRICE 👀 Just pay with your eligible ",
+  "detail": "Bank Al Habib cardholders, don’t walk. RUN. 🏃‍♂️💨 Your next Froth fix comes with 50% OFF. Yes, HALF PRICE 👀 Just pay with your eligible Bank Al Habib card and let the good times pour. Terms & Conditions * 50% discount, capped at PKR 3,000. * Valid on all items. * Valid from 1 December to 31 December",
+  "url": "https://www.facebook.com/ads/library/?id=2612737412571848",
+  "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-31T19:48:49.542446Z"
+ },
+ {
+  "id": "lead-brand-priceoye-33ac4d22b3",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 72% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 72,
+  "riskyHost": false,
+  "foundAt": "2026-12-31T19:15:42.371617Z"
  },
  {
   "id": "lead-brand-naheed-57faf026fc",
