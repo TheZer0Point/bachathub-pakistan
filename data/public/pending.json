@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-a96113f4d8",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 66% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk",
-  "discountPercent": 66,
-  "riskyHost": false,
-  "foundAt": "2026-12-31T07:16:24.957469Z"
- },
- {
   "id": "lead-2ab35dda93",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1572384677997699",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-31T07:16:24.957469Z"
+  "foundAt": "2026-12-31T13:30:20.157353Z"
  },
  {
   "id": "lead-a371e58d0e",
@@ -37,12 +22,12 @@
   "brandName": "Breakout",
   "brandId": "brand-breakout",
   "category": "clothes",
-  "title": "Breakout: The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Pull through dangle earrings PK",
-  "detail": "The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Pull through dangle earrings PKR999 Shop Now (ad started 22 Dec 2026)",
+  "title": "Breakout: The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Metal earrings PKR899 Shop Now",
+  "detail": "The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Metal earrings PKR899 Shop Now (ad started 22 Dec 2026)",
   "url": "https://www.facebook.com/ads/library/?id=2377507796376570",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2026-12-31T07:16:24.957469Z"
+  "foundAt": "2026-12-31T13:30:20.157353Z"
  },
  {
   "id": "lead-df2b75e776",
@@ -52,12 +37,12 @@
   "brandName": "Kayseria",
   "brandId": "brand-kayseria",
   "category": "clothes",
-  "title": "Kayseria: Winter Sale'26 | Flat 30% & 20% Off Selling Fast | 2Pc & 3Pc Suits | Unstitched SEFAM.COM PKR7,992 Shop Now",
-  "detail": "Winter Sale'26 | Flat 30% & 20% Off Selling Fast | 2Pc & 3Pc Suits | Unstitched SEFAM.COM PKR7,992 Shop Now (ad started 04 Dec 2026)",
+  "title": "Kayseria: Winter Sale'26 | Flat 30% & 20% Off Selling Fast | 2Pc & 3Pc Suits | Unstitched SEFAM.COM PKR4,543 Shop Now",
+  "detail": "Winter Sale'26 | Flat 30% & 20% Off Selling Fast | 2Pc & 3Pc Suits | Unstitched SEFAM.COM PKR4,543 Shop Now (ad started 04 Dec 2026)",
   "url": "https://www.facebook.com/ads/library/?id=2127755621185280",
   "discountPercent": 20,
   "riskyHost": false,
-  "foundAt": "2026-12-31T07:16:24.957469Z"
+  "foundAt": "2026-12-31T13:30:20.157353Z"
  },
  {
   "id": "lead-de4fdf85eb",
@@ -72,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1886722382456694",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-31T07:16:24.957469Z"
+  "foundAt": "2026-12-31T13:30:20.157353Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -87,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-31T07:16:24.957469Z"
+  "foundAt": "2026-12-31T13:30:20.157353Z"
  },
  {
   "id": "lead-521a48ed7f",
@@ -102,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2241285916599642",
   "discountPercent": 12,
   "riskyHost": false,
-  "foundAt": "2026-12-31T07:16:24.957469Z"
+  "foundAt": "2026-12-31T13:30:20.157353Z"
  },
  {
   "id": "lead-bfd7dc3458",
@@ -117,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1481227193499503",
   "discountPercent": 10,
   "riskyHost": false,
-  "foundAt": "2026-12-31T07:16:24.957469Z"
+  "foundAt": "2026-12-31T13:30:20.157353Z"
  },
  {
   "id": "lead-42821fc989",
@@ -132,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=3224840081180518",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-31T07:16:24.957469Z"
+  "foundAt": "2026-12-31T13:30:20.157353Z"
  },
  {
   "id": "lead-f4b1f5e5a0",
@@ -147,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2631018837410534",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2026-12-31T07:16:24.957469Z"
+  "foundAt": "2026-12-31T13:30:20.157353Z"
  },
  {
   "id": "lead-164af8c3da",
@@ -161,6 +146,21 @@
   "detail": "Winter just got a whole lot sweeter! ❄🥧✨ Treat yourself to your Pie in the Sky favourites and enjoy delightful winter discounts with the bank cards listed in the post. Because a little extra sweetness (and savings!) is always a good idea! 💳🤎 #PieInTheSky #WinterTreats #WinterDiscounts #sweetsavings ",
   "url": "https://www.facebook.com/ads/library/?id=1895692204775458",
   "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2026-12-31T13:30:20.157353Z"
+ },
+ {
+  "id": "lead-brand-priceoye-a96113f4d8",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 66% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk",
+  "discountPercent": 66,
   "riskyHost": false,
   "foundAt": "2026-12-31T07:16:24.957469Z"
  },
