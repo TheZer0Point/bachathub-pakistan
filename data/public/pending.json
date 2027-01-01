@@ -1,18 +1,33 @@
 [
  {
-  "id": "lead-brand-priceoye-9cdd8f03c5",
+  "id": "lead-brand-naheed-4d83b859e1",
+  "kind": "deal_lead",
+  "sourceId": "brand-naheed",
+  "sourceName": "Naheed Supermarket",
+  "brandName": "Naheed Supermarket",
+  "brandId": "brand-naheed",
+  "category": "grocery",
+  "title": "Naheed Supermarket website mentions up to 30% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://www.naheed.pk",
+  "discountPercent": 30,
+  "riskyHost": false,
+  "foundAt": "2027-01-01T08:19:34.420571Z"
+ },
+ {
+  "id": "lead-brand-priceoye-f5af8dbceb",
   "kind": "deal_lead",
   "sourceId": "brand-priceoye",
   "sourceName": "PriceOye",
   "brandName": "PriceOye",
   "brandId": "brand-priceoye",
   "category": "mobiles",
-  "title": "PriceOye website mentions up to 69% off",
+  "title": "PriceOye website mentions up to 75% off",
   "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
   "url": "https://priceoye.pk/sale",
-  "discountPercent": 69,
+  "discountPercent": 75,
   "riskyHost": false,
-  "foundAt": "2027-01-01T07:22:40.840803Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-2ab35dda93",
@@ -27,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1572384677997699",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-a371e58d0e",
@@ -37,12 +52,12 @@
   "brandName": "Breakout",
   "brandId": "brand-breakout",
   "category": "clothes",
-  "title": "Breakout: The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Pull through dangle earrings PK",
-  "detail": "The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Pull through dangle earrings PKR999 Shop Now (ad started 22 Dec 2026)",
+  "title": "Breakout: The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Resin hoop earrings PKR899 Shop",
+  "detail": "The Breakout New Year Sale is here: Flat 50% & 30% off. Shop now before your size sells out. BREAKOUT.COM.PK Resin hoop earrings PKR899 Shop Now (ad started 22 Dec 2026)",
   "url": "https://www.facebook.com/ads/library/?id=2377507796376570",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-d56fd2a9c1",
@@ -57,7 +72,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1239722541712872",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-de4fdf85eb",
@@ -72,7 +87,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1886722382456694",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -87,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-521a48ed7f",
@@ -102,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2241285916599642",
   "discountPercent": 12,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-164af8c3da",
@@ -117,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1895692204775458",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-9569ec7a63",
@@ -132,7 +147,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1038872355313371",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-0b091a408d",
@@ -147,7 +162,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1643878050875184",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-53de753025",
@@ -162,7 +177,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1486725616312972",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-04b3d4bb4e",
@@ -177,7 +192,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1515269997181893",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-e20beec099",
@@ -192,7 +207,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2612737412571848",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-01T02:08:42.765336Z"
+  "foundAt": "2027-01-01T08:19:34.420571Z"
  },
  {
   "id": "lead-brand-priceoye-33ac4d22b3",
@@ -208,20 +223,5 @@
   "discountPercent": 72,
   "riskyHost": false,
   "foundAt": "2026-12-31T19:15:42.371617Z"
- },
- {
-  "id": "lead-brand-naheed-57faf026fc",
-  "kind": "deal_lead",
-  "sourceId": "brand-naheed",
-  "sourceName": "Naheed Supermarket",
-  "brandName": "Naheed Supermarket",
-  "brandId": "brand-naheed",
-  "category": "grocery",
-  "title": "Naheed Supermarket website mentions up to 41% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://www.naheed.pk",
-  "discountPercent": 41,
-  "riskyHost": false,
-  "foundAt": "2026-12-29T17:36:55.133603Z"
  }
 ]
