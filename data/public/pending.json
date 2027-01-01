@@ -1,18 +1,18 @@
 [
  {
-  "id": "lead-brand-priceoye-f5af8dbceb",
+  "id": "lead-brand-priceoye-9cdd8f03c5",
   "kind": "deal_lead",
   "sourceId": "brand-priceoye",
   "sourceName": "PriceOye",
   "brandName": "PriceOye",
   "brandId": "brand-priceoye",
   "category": "mobiles",
-  "title": "PriceOye website mentions up to 75% off",
+  "title": "PriceOye website mentions up to 69% off",
   "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
   "url": "https://priceoye.pk/sale",
-  "discountPercent": 75,
+  "discountPercent": 69,
   "riskyHost": false,
-  "foundAt": "2027-01-01T14:29:57.329752Z"
+  "foundAt": "2027-01-01T15:01:56.010153Z"
  },
  {
   "id": "lead-2ab35dda93",
