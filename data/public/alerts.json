@@ -1,5 +1,15 @@
 [
  {
+  "id": "al-brand-telemart-failing-202701020133",
+  "sourceId": "brand-telemart",
+  "kind": "failing",
+  "severity": "high",
+  "title": "Scraper: Telemart failed 3 times in a row",
+  "description": "All fallback methods failed. Last error: woo HTTP 400; html/sale HTTP 402; html/collections/sale HTTP 402; html/sales HTTP 402; html/offers HTTP 402; html/ HTTP 402. Last good data is kept for 72h. Source paused for 6h, then retried automatically. URL: https://www.telemart.pk/",
+  "createdAt": "2027-01-02T01:33:40.310699Z",
+  "status": "open"
+ },
+ {
   "id": "al-brand-chenone-recovered-202701011333",
   "sourceId": "brand-chenone",
   "kind": "recovered",
