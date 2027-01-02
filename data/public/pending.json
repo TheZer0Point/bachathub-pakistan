@@ -1,20 +1,5 @@
 [
  {
-  "id": "lead-brand-priceoye-f5af8dbceb",
-  "kind": "deal_lead",
-  "sourceId": "brand-priceoye",
-  "sourceName": "PriceOye",
-  "brandName": "PriceOye",
-  "brandId": "brand-priceoye",
-  "category": "mobiles",
-  "title": "PriceOye website mentions up to 75% off",
-  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
-  "url": "https://priceoye.pk/sale",
-  "discountPercent": 75,
-  "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
- },
- {
   "id": "lead-2ab35dda93",
   "kind": "deal_lead",
   "sourceId": "meta-pk-flat-sale",
@@ -27,7 +12,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1572384677997699",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
+  "foundAt": "2027-01-02T15:34:53.592830Z"
  },
  {
   "id": "lead-a371e58d0e",
@@ -42,7 +27,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2377507796376570",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
+  "foundAt": "2027-01-02T15:34:53.592830Z"
  },
  {
   "id": "lead-d56fd2a9c1",
@@ -57,7 +42,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1239722541712872",
   "discountPercent": 30,
   "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
+  "foundAt": "2027-01-02T15:34:53.592830Z"
  },
  {
   "id": "lead-7c7f804a7f",
@@ -72,7 +57,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1139159249148996",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
+  "foundAt": "2027-01-02T15:34:53.592830Z"
  },
  {
   "id": "lead-dd1065a985",
@@ -87,7 +72,22 @@
   "url": "https://www.facebook.com/ads/library/?id=4482728968655074",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
+  "foundAt": "2027-01-02T15:34:53.592830Z"
+ },
+ {
+  "id": "lead-94ba6ad3ab",
+  "kind": "deal_lead",
+  "sourceId": "meta-pk-shoes",
+  "sourceName": "Meta Ad Library",
+  "brandName": "Clive Shoes: UPTO 70% OFF ON CLIVE SHOES Upgrade your footwe",
+  "brandId": null,
+  "category": "shoes",
+  "title": "Clive Shoes: UPTO 70% OFF ON CLIVE SHOES Upgrade your footwear collection with premium comfort, trendy designs, and unbeatable prices. Limited-time offer",
+  "detail": "UPTO 70% OFF ON CLIVE SHOES Upgrade your footwear collection with premium comfort, trendy designs, and unbeatable prices. Limited-time offer. Don't miss out! Shop now and grab your favourites before they're gone! Low impression count Low impression count (ad started 02 Jan 2027)",
+  "url": "https://www.facebook.com/ads/library/?id=1504593115197755",
+  "discountPercent": 70,
+  "riskyHost": false,
+  "foundAt": "2027-01-02T15:34:53.592830Z"
  },
  {
   "id": "lead-521a48ed7f",
@@ -102,7 +102,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2241285916599642",
   "discountPercent": 12,
   "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
+  "foundAt": "2027-01-02T15:34:53.592830Z"
  },
  {
   "id": "lead-0b091a408d",
@@ -117,7 +117,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1643878050875184",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
+  "foundAt": "2027-01-02T15:34:53.592830Z"
  },
  {
   "id": "lead-9569ec7a63",
@@ -132,7 +132,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1038872355313371",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
+  "foundAt": "2027-01-02T15:34:53.592830Z"
  },
  {
   "id": "lead-04b3d4bb4e",
@@ -147,7 +147,7 @@
   "url": "https://www.facebook.com/ads/library/?id=1515269997181893",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
+  "foundAt": "2027-01-02T15:34:53.592830Z"
  },
  {
   "id": "lead-e20beec099",
@@ -162,7 +162,7 @@
   "url": "https://www.facebook.com/ads/library/?id=2612737412571848",
   "discountPercent": 50,
   "riskyHost": false,
-  "foundAt": "2027-01-02T09:12:29.155470Z"
+  "foundAt": "2027-01-02T15:34:53.592830Z"
  },
  {
   "id": "lead-978071329d",
@@ -176,6 +176,21 @@
   "detail": "Enjoy FLAT 50% OFF on the entire menu at Sonora when you pay with your Easypaisa Platinum Card. Good coffee, great food, and half the bill. What’s not to love? See you at Sonora. T&Cs apply. INSTAGRAM.COM Sonora Community Cafe Visit Instagram profile (ad started 30 Dec 2026)",
   "url": "https://www.facebook.com/ads/library/?id=1726155085723414",
   "discountPercent": 50,
+  "riskyHost": false,
+  "foundAt": "2027-01-02T15:34:53.592830Z"
+ },
+ {
+  "id": "lead-brand-priceoye-f5af8dbceb",
+  "kind": "deal_lead",
+  "sourceId": "brand-priceoye",
+  "sourceName": "PriceOye",
+  "brandName": "PriceOye",
+  "brandId": "brand-priceoye",
+  "category": "mobiles",
+  "title": "PriceOye website mentions up to 75% off",
+  "detail": "Found in page text only (no old/new prices). Please check the site before approving.",
+  "url": "https://priceoye.pk/sale",
+  "discountPercent": 75,
   "riskyHost": false,
   "foundAt": "2027-01-02T09:12:29.155470Z"
  },
